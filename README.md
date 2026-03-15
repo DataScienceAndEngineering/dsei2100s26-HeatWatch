@@ -6,51 +6,29 @@ Predicting Buildings That Might Be Indoor Heat-Traps in Summer
 Project Organization
 ------------
 
-    ├── LICENSE
-    ├── Makefile           <- Makefile with commands like `make data` or `make train`
-    ├── README.md          <- The top-level README for developers using this project.
-    ├── data
-    │   ├── external       <- Data from third party sources.
-    │   ├── interim        <- Intermediate data that has been transformed.
-    │   ├── processed      <- The final, canonical data sets for modeling.
-    │   └── raw            <- The original, immutable data dump.
-    │
-    ├── docs               <- A default Sphinx project; see sphinx-doc.org for details
-    │
-    ├── models             <- Trained and serialized models, model predictions, or model summaries
-    │
-    ├── notebooks          <- Jupyter notebooks. Naming convention is a number (for ordering),
-    │                         the creator's initials, and a short `-` delimited description, e.g.
-    │                         `1.0-jqp-initial-data-exploration`.
-    │
-    ├── references         <- Data dictionaries, manuals, and all other explanatory materials.
-    │
-    ├── reports            <- Generated analysis as HTML, PDF, LaTeX, etc.
-    │   └── figures        <- Generated graphics and figures to be used in reporting
-    │
-    ├── requirements.txt   <- The requirements file for reproducing the analysis environment, e.g.
-    │                         generated with `pip freeze > requirements.txt`
-    │
-    ├── setup.py           <- makes project pip installable (pip install -e .) so src can be imported
-    ├── src                <- Source code for use in this project.
-    │   ├── __init__.py    <- Makes src a Python module
-    │   │
-    │   ├── data           <- Scripts to download or generate data
-    │   │   └── make_dataset.py
-    │   │
-    │   ├── features       <- Scripts to turn raw data into features for modeling
-    │   │   └── build_features.py
-    │   │
-    │   ├── models         <- Scripts to train models and then use trained models to make
-    │   │   │                 predictions
-    │   │   ├── predict_model.py
-    │   │   └── train_model.py
-    │   │
-    │   └── visualization  <- Scripts to create exploratory and results oriented visualizations
-    │       └── visualize.py
-    │
-    └── tox.ini            <- tox file with settings for running tox; see tox.readthedocs.io
+    dsei2100s26-HeatWatch/
+    |-- README.md
+    |-- docs/
+    |   |-- proposal.md          # <-- Your proposal goes here
+    |   +-- meetings/
+    |       +-- raw/             # Meeting transcripts (.vtt, .txt) -- no audio/video
+    |-- data/
+    |   |-- raw/                 # Original, immutable data (NOT in repo -- see .gitignore)
+    |   |-- processed/           # Cleaned data ready for modeling (NOT in repo)
+    |   +-- README.md            # Download instructions: where to get the data
+    |-- notebooks/
+    |   |-- experiments/         # EDA, prototyping, tuning -- exploratory work
+    |   +-- reports/             # Polished, reproducible -- generates final figures/tables
+    |-- src/
+    |   +-- __init__.py
+    |-- models/                  # Saved model artifacts (NOT in repo -- see .gitignore)
+    |-- reports/
+    |   +-- figures/
+    |-- requirements.txt         # Python dependencies
+    |-- .gitignore               # Excludes audio/video, data, models, archives
+    +-- Makefile                 # Optional: for reproducibility
 
+**Notebook naming convention:** Use the format `<stage>.<number>-<author>-<description>.ipynb`, where stage indicates the project phase (0 = EDA, 1 = baseline, 2 = model comparison, 3 = evaluation). This convention applies within each subfolder. Examples: `notebooks/experiments/0.1-alice-eda.ipynb`, `notebooks/experiments/1.1-bob-baseline-logreg.ipynb`, `notebooks/reports/3.1-team-final-figures.ipynb`.
 
 --------
 
