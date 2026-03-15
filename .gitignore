@@ -87,3 +87,29 @@ target/
 
 # Mypy cache
 .mypy_cache/
+
+
+
+# --- Project Specific Banned Files ---
+# Block all large data files (raw and processed)
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/README.md
+
+# Block all trained model artifacts
+models/*
+!models/README.md
+
+# Block large archives and media recordings
+*.zip
+*.tar
+*.gz
+*.mp4
+*.mov
+*.vtt
+*.txt
+# Note: Above we allow meeting transcripts, but block other large text dumps
+
+# Block environment files
+.env
