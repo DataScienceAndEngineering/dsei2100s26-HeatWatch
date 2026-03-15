@@ -1,9 +1,9 @@
-HeatWatch
-==============================
+# Heat Watch: Predicting Buildings That Might Be Indoor Heat-Traps in Summer
+**Team Name:** Heat Mapsters
 
-Predicting Buildings That Might Be Indoor Heat-Traps in Summer
+**Project Summary:** Heat Watch is a machine learning classification project that identifies "Thermal Leaks" in New York City's aging building stock by analyzing complex, non-linear structural and energy data. This predictive tool enables city agencies (like MOCEJ and DOHMH) and urban planners to transition from reactionary 311 responses to proactively prioritizing building retrofits and emergency interventions for vulnerable communities during extreme heat.
 
-Project Organization
+## Project Organization
 ------------
 
     dsei2100s26-HeatWatch/
