@@ -1,10 +1,12 @@
 # Heat Watch: Predicting Buildings That Might Be Indoor Heat-Traps in Summer
+
 **Team Name:** Heat Mapsters
 
 **Project Summary:** Heat Watch is a machine learning classification project that identifies "Thermal Leaks" in New York City's aging building stock by analyzing complex, non-linear structural and energy data. This predictive tool enables city agencies (like MOCEJ and DOHMH) and urban planners to transition from reactionary 311 responses to proactively prioritizing building retrofits and emergency interventions for vulnerable communities during extreme heat.
 
 ## Project Organization
-------------
+
+---
 
     dsei2100s26-HeatWatch/
     |-- README.md
@@ -30,6 +32,8 @@
 
 **Notebook naming convention:** Use the format `<stage>.<number>-<author>-<description>.ipynb`, where stage indicates the project phase (0 = EDA, 1 = baseline, 2 = model comparison, 3 = evaluation). This convention applies within each subfolder. Examples: `notebooks/experiments/0.1-alice-eda.ipynb`, `notebooks/experiments/1.1-bob-baseline-logreg.ipynb`, `notebooks/reports/3.1-team-final-figures.ipynb`.
 
---------
+---
 
-<p><small>Project based on the <a target="_blank" href="https://drivendata.github.io/cookiecutter-data-science/">cookiecutter data science project template</a>. #cookiecutterdatascience</small></p>
+**Reproducibility:** Clone this repository, and follow the intructions in `data/README.md` to download the large datasets. Install dependencies from `requirements.txt`. Run the notebooks in order (starting with EDA) to reproduce our analysis and results.
+
+Project based on the [cookiecutter data science project template](https://drivendata.github.io/cookiecutter-data-science/). #cookiecutterdatascience
