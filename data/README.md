@@ -2,8 +2,8 @@
 
 ## Local Setup
 
-1.  Download the large files from the URL below.
-2.  Place the downloaded files directly into the `data/raw/` directory.
+1.  Download the large raw csv file from the URL below.
+2.  Place the downloadeded file directly into the `data/raw/` directory.
 3.  **Do not** commit this file to GitHub. Ensure `.gitignore` is active.
 
   
