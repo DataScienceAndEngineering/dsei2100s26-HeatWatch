@@ -1,0 +1,1575 @@
+[NOUSHIN HAQUE] 16:55:48
+You can hear me, right?
+
+[Angel Torres] 16:55:50
+Yep, I can hear you. Okay, so let me go back to sharing screen, minimize this.
+
+[NOUSHIN HAQUE] 16:55:55
+I'm gonna…
+
+[Angel Torres] 16:55:58
+Master's
+
+[NOUSHIN HAQUE] 16:55:59
+unimportant things, yeah. Okay, perfect. So I had a…
+
+[Angel Torres] 16:56:01
+There's,
+
+[Angel Torres] 16:56:03
+This is not that. So share
+
+[NOUSHIN HAQUE] 16:56:07
+Yeah, my bad. I was asking to, like, get Oreos and stuff, so…
+
+[Angel Torres] 16:56:10
+You're good, you're good, you're good. No, I needed to stretch up and walk. I've been sitting down for way too long
+
+[NOUSHIN HAQUE] 16:56:14
+Yeah.
+
+[Angel Torres] 16:56:16
+Okay, share screen… okay, that's good. Minimize this. Okay, so
+
+[Angel Torres] 16:56:21
+Back from when we were going off of committed. Okay, so currently it has been
+
+[NOUSHIN HAQUE] 16:56:22
+Okay.
+
+[Angel Torres] 16:56:28
+committed on my local branch. Now I need to make it so that way it's uploaded to the online branch so you can see the changes. So, if you see in, like, the lower left-hand side, it says here… it says push one commit. So, you can make as many commits in your branch
+
+[NOUSHIN HAQUE] 16:56:34
+Great.
+
+[Angel Torres] 16:56:43
+That won't be, like, affected. The only one that will be affected if it was something on the main branch. You cannot make commits to the main branch, it's been disabled. And the only reason why I disabled it was because he said to disable it in the instructions. So that's like that. If it's on any other branch
+
+[NOUSHIN HAQUE] 16:56:50
+Wait.
+
+[Angel Torres] 16:56:57
+You can make as many commits. Once you're done with it, though, don't just… don't just, like, close the VS Code. Make sure that it gets published. So I'm gonna push the one commit
+
+[Angel Torres] 16:57:05
+So it's gonna give you a thing saying, hey, this action's gonna pull and push commits. You say, okay, yeah, I want to send that to the commit
+
+[Angel Torres] 16:57:12
+And then you'll see that this thing will now get updated, so it'll say outgoing changes. Now it has been updated, because you'll see the cloud icon next to whatever branch that you're on. So, you see how it says origin slash EDA for housing complaints? So that means
+
+[NOUSHIN HAQUE] 16:57:25
+Yeah.
+
+[Angel Torres] 16:57:27
+the online, like, well, everyone can see, well, just us in the internet. I mean, the professor, you, Ayida, and I, you can see it under the origin. If you see, like, that blue thing, I mean, it doesn't have to be blue, but the circle thing, whatever the branch that you're currently viewing on the local
+
+[NOUSHIN HAQUE] 16:57:31
+Yeah.
+
+[NOUSHIN HAQUE] 16:57:33
+Yeah.
+
+[NOUSHIN HAQUE] 16:57:42
+Yeah. Okay.
+
+[Angel Torres] 16:57:42
+That's where you are. When you see that, that means we are up to date.
+
+[Angel Torres] 16:57:48
+There's other ones that show like different
+
+[NOUSHIN HAQUE] 16:57:49
+He added renaming…
+
+[NOUSHIN HAQUE] 16:57:51
+Uh, yeah, yeah, yeah.
+
+[Angel Torres] 16:57:52
+Damn
+
+[Angel Torres] 16:57:53
+Yeah, so then now I'm going to go, I can do a quick check to, I'm just going to move this to the side. I'm going to minimize this. Let's go to the browser and then go to here, and then I'm going to do a quick refresh
+
+[Angel Torres] 16:58:06
+And then I can now see boom, EDA has a recent push 54 seconds ago, and then I can create a pull request if I really wanted to. Let's say I didn't want to do it from the website because again, you could do everything from VS Code
+
+[NOUSHIN HAQUE] 16:58:13
+Okay.
+
+[Angel Torres] 16:58:20
+The way you would want to make a pull request is you would have this thing create pull request. Now
+
+[NOUSHIN HAQUE] 16:58:23
+Okay.
+
+[Angel Torres] 16:58:24
+That icon right there, if you're gonna make a pull request, you would simply click on it. Actually, I'll make a pull request right now, because of,
+
+[Angel Torres] 16:58:32
+I think it'd be easier if everything is, like, put them to main right now. And then after that, you guys can
+
+[Angel Torres] 16:58:39
+add new branches off of that. Yeah, that's what we'll do. And then from there, after we do that, we'll delete the old branch that you had and
+
+[Angel Torres] 16:58:49
+And I can show how you can do that in VS Code because in case, let's say you have another branch, right? I mean, if I ever delete a branch, I will make obviously an announcement saying, hey, I'm going to delete this branch.
+
+[NOUSHIN HAQUE] 16:58:57
+Right.
+
+[Angel Torres] 16:58:59
+And then, you know, even if that gets deleted, you'd be like, no, I had something there. Don't worry about it, because again, it's in the Git log. So I can always go back and retrieve it from there. So I'm going to put create pull request
+
+[Angel Torres] 16:59:08
+Making a pull request. And then I want to say, okay, then we have to choose whatever the base is. I want to make the base to main. So I'm going to put over here, I'm going to make the base to main because that's the thing we want to merge it into.
+
+[NOUSHIN HAQUE] 16:59:18
+Right. It's like the actual main folder.
+
+[Angel Torres] 16:59:24
+The main folder, it's not a folder. It's the branch
+
+[NOUSHIN HAQUE] 16:59:26
+And sorry, yeah, Bran, Japan, my bad. I just think of them as, like, directories, like, little, like, sections, but yeah.
+
+[Angel Torres] 16:59:28
+Yeah, yeah, no, sorry, I know I'm being
+
+[Angel Torres] 16:59:33
+Yeah, yeah, yeah. Sorry, I'm just… yeah, but I'm just using branch because that's the naming convention that you know
+
+[NOUSHIN HAQUE] 16:59:36
+No, no, you're so right, like, that's the actual… I have to, like, put that in my head. Okay.
+
+[Angel Torres] 16:59:41
+So you have to make a title of whatever the pull request is going to be. I'm going to say I'm going to make a new one. Actually, EDA for housing complaints and violations is a pretty good one, but I'm also going to say updated
+
+[Angel Torres] 16:59:53
+And…
+
+[Angel Torres] 16:59:54
+And updates
+
+[Angel Torres] 16:59:57
+To, naming conventions
+
+[NOUSHIN HAQUE] 16:59:59
+Okay.
+
+[Angel Torres] 17:00:01
+And then you have to put a description of whatever it is. So we put
+
+[Angel Torres] 17:00:09
+Oh, and then obviously, if you want to see what are the comparisons, like, what has been done. So, for example, I can go to data slash readme, and then see what has been done between now and then. Now, before, I just had large files can be found in this website, which wasn't really useful at all. This is much more in-depth, you know, showing what the person has to do when they download from the NYPC website. So I'm going to
+
+[NOUSHIN HAQUE] 17:00:16
+Right.
+
+[Angel Torres] 17:00:28
+We have updated instructions
+
+[Angel Torres] 17:00:30
+That the user who clones
+
+[NOUSHIN HAQUE] 17:00:33
+No.
+
+[Angel Torres] 17:00:33
+The repository has to do in order to run the run the EDAs
+
+[Angel Torres] 17:00:40
+And what else do we have? For EDAs for both
+
+[Angel Torres] 17:00:45
+For both data sets
+
+[Angel Torres] 17:00:48
+For… actually, I shouldn't say both, for data sets, because it's multiple data sets. For data sets that will be used
+
+[NOUSHIN HAQUE] 17:00:51
+Yeah, yeah, yeah.
+
+[Angel Torres] 17:00:54
+For the models and validation portions.
+
+[Angel Torres] 17:01:01
+We have also… what did I say? It says leading me to choose the… No, no, choose
+
+[Angel Torres] 17:01:08
+Choose
+
+[NOUSHIN HAQUE] 17:01:11
+Just…
+
+[Angel Torres] 17:01:12
+Choose most recent
+
+[Angel Torres] 17:01:15
+In Discord
+
+[Angel Torres] 17:01:18
+And this
+
+[NOUSHIN HAQUE] 17:01:21
+I sent her the link.
+
+[Angel Torres] 17:01:22
+That's cool. Okay, good. Thank you for that.
+
+[Angel Torres] 17:01:24
+Sorry, I'm doing like that because
+
+[NOUSHIN HAQUE] 17:01:25
+No, I know, that's why I was like…
+
+[Angel Torres] 17:01:26
+I don't… I don't have an Apple device, so I need to, like, send it to Discord, then through my phone, send it over there
+
+[NOUSHIN HAQUE] 17:01:31
+I keep forgetting, because Leisha was also, like, she's like, I don't see anything that you're doing, and I'm like…
+
+[NOUSHIN HAQUE] 17:01:36
+I totally forgot that she doesn't have her… it must have just opened.
+
+[Angel Torres] 17:01:39
+No, no, no, it helps with that. But, you know, it's fine. I'm getting used to it. Phone link allows me to directly send message to each of you guys individually on my laptop, which is nice. But due to Apple's like encryption, I can't do the same with group chats.
+
+[Angel Torres] 17:01:53
+That's why I have to do it from there. Anyway, what was I doing? That will be used for the models and validation portions. We have inserted
+
+[Angel Torres] 17:02:05
+inserted new packages
+
+[Angel Torres] 17:02:08
+Packages that actually was it just the one? Was it just Polars? No, no, that was multiple packages, because these ones that you had from these guys, because I tried running them earlier, and I couldn't run them. Then I checked, I was like, oh, it's because I didn't have these packages, so add them. We've registered new packages that, users will have to
+
+[NOUSHIN HAQUE] 17:02:14
+Yeah.
+
+[NOUSHIN HAQUE] 17:02:24
+Oh, you should write the shop stuff, too. Yeah, yeah, yeah. Okay, those are all correct.
+
+[Angel Torres] 17:02:28
+We'll have to install
+
+[Angel Torres] 17:02:32
+On their version of Python
+
+[Angel Torres] 17:02:37
+I think that's it. We have updated instructions to the user who clones the process. We also
+
+[Angel Torres] 17:02:44
+Also, instead of have
+
+[Angel Torres] 17:02:46
+And then what else? This is, yeah, EDA is
+
+[Angel Torres] 17:02:55
+And then lastly
+
+[Angel Torres] 17:02:56
+Last but not least
+
+[Angel Torres] 17:03:00
+But not, oh my goodness, I can't I can't spell out. Last but not least.
+
+[Angel Torres] 17:03:04
+The EDA is
+
+[Angel Torres] 17:03:08
+The first, the EDAs
+
+[Angel Torres] 17:03:11
+Have been added
+
+[Angel Torres] 17:03:13
+Oh, to note
+
+[Angel Torres] 17:03:16
+We will need to
+
+[Angel Torres] 17:03:20
+Change the naming
+
+[NOUSHIN HAQUE] 17:03:21
+Oh, yeah.
+
+[Angel Torres] 17:03:22
+convention further
+
+[NOUSHIN HAQUE] 17:03:23
+and relative balance.
+
+[Angel Torres] 17:03:25
+Due to possible
+
+[Angel Torres] 17:03:28
+inconsistencies
+
+[Angel Torres] 17:03:32
+With renaming inconsistency
+
+[Aida] 17:03:35
+Been here the whole time.
+
+[NOUSHIN HAQUE] 17:03:36
+No, I know, I know.
+
+[Angel Torres] 17:03:39
+I'm typing, so I'm focusing on that. Do the possible inconsistencies with renaming
+
+[Aida] 17:03:40
+Like, bro.
+
+[Angel Torres] 17:03:47
+Path… path
+
+[Angel Torres] 17:03:51
+The renaming path files
+
+[NOUSHIN HAQUE] 17:03:54
+Yeah, you can just, like, develop a path, like, file paths, yeah.
+
+[Angel Torres] 17:03:55
+No, file paths, let me just
+
+[Angel Torres] 17:03:58
+Okay, yep, and that's it. Okay, so then once that's done
+
+[Angel Torres] 17:04:01
+I can then create… you have a couple options. You can kind of just create you can actually create a draft in case you'd be like, I want to just run this by if I want to do a quick spell check or whatever. I'm not doing this in this manner because, again, it's going to be read by like one of you guys and then you guys read it over
+
+[Angel Torres] 17:04:16
+Check, you know, if that makes sense, and then be like, okay, I approve. So then I'm gonna create it. Oh, before I do that, here's where the assigning stuff comes in hand. So, the assigning part is, like, whoever you put the assigning part. Now
+
+[Angel Torres] 17:04:27
+I'm only committing the parts that I have updated or changed. So I am updating my EDAs that I had previously for the building structure, which we are going to rename later LLA4
+
+[Angel Torres] 17:04:38
+And also the violations and complaints
+
+[NOUSHIN HAQUE] 17:04:40
+Okay.
+
+[Angel Torres] 17:04:42
+I have only modified, again, the relative pathing for this one, for the path join, because the outputs, right, if you notice, like these are for voters, these are for like any local, but the path
+
+[NOUSHIN HAQUE] 17:04:45
+Yeah, just around…
+
+[Angel Torres] 17:04:55
+The path join is the important part, right? Because then we have to make sure that runs on other machines and then requirements. So then I'm going to put for assignee, this was for myself. So I'm just going to click me
+
+[Angel Torres] 17:05:07
+So that's there. And then, oh wait, forgot. Hold on
+
+[Angel Torres] 17:05:13
+Because of the Zoom thing, it's in the way. Let me put this over here. So, normally, you click your name, or like whoever, like, or whoever's doing that, but yeah, whatever your name. You click okay.
+
+[NOUSHIN HAQUE] 17:05:15
+Oh, right, right.
+
+[Angel Torres] 17:05:23
+And then you see it under right over here on, like, the left side, you know, assignee. So you see that light logo part
+
+[Angel Torres] 17:05:29
+Then, for the reviewers, you put reviewers who you want to look it over. So I'm gonna put you and Nushin, or no, you and Ayeda, what, I can't… you know what I'm talking about.
+
+[NOUSHIN HAQUE] 17:05:37
+Yeah.
+
+[Angel Torres] 17:05:38
+I need coffee. I made espresso, I need to reward, I need to have some
+
+[NOUSHIN HAQUE] 17:05:41
+No, you mean something.
+
+[Angel Torres] 17:05:42
+So I'm going to put OK,
+
+[Angel Torres] 17:05:44
+Honestly, I think what happened was that you might have accidentally clicked Copilot, because they are right next to each other, so that's probably what happened. That… then you're going to want to apply labels. Now, you apply the label after you've chose the project. So I'm actually going to go to set projects. Obviously, this is the HeatWatch project, so I'm going to put that, click OK
+
+[NOUSHIN HAQUE] 17:05:48
+Yeah.
+
+[Angel Torres] 17:06:02
+So it's on a HeatWatch project, and then for set milestone
+
+[Angel Torres] 17:06:06
+We didn't put milestones for the repository yet, because we've been usually following GitHub issues along with
+
+[Angel Torres] 17:06:12
+What was the other thing that we were using? Like, the wiki meeting as well. We're just gonna stick with the GitHub issues for now because that's been like consistent with it because milestones seem a little arbitrary at this point for like what we're doing over here. And then label, I'm just going to put that this was mainly for
+
+[Aida] 17:06:18
+Okay.
+
+[Angel Torres] 17:06:31
+Like, this was for, like, purely documentation. And then, but then if you want to update it more, we can do this one later
+
+[NOUSHIN HAQUE] 17:06:37
+Yeah. There's a lot of details.
+
+[Angel Torres] 17:06:38
+And then after that, once everything's done, then I'm going to put create. So then I create
+
+[Angel Torres] 17:06:44
+And then
+
+[NOUSHIN HAQUE] 17:06:44
+Yeah, that's a lot of stuff for a pull request.
+
+[Aida] 17:06:44
+Yeah.
+
+[Angel Torres] 17:06:48
+Yeah. And then, boom, the pull request has been made. This is pull request number 20. And then you can check over here. This is like typically what you would view when you actually get onto the GitHub
+
+[Angel Torres] 17:07:00
+assignment, or like, whatever, and then some one of you guys has to, like, look at
+
+[Aida] 17:07:01
+So a pull request in comp… so when you're… that's like a commit too.
+
+[Angel Torres] 17:07:06
+No, no, no, so that's separate from a commit. So
+
+[NOUSHIN HAQUE] 17:07:08
+to do…
+
+[Angel Torres] 17:07:09
+Okay
+
+[Angel Torres] 17:07:10
+When you can work, when you're working on a branch, right, other than main, because the mains we are not committing to. You work on a branch that is not main
+
+[Angel Torres] 17:07:19
+And then after that, you can make it as many commits as you want. When you make the commit, you're adding or deleting or editing some portion such that
+
+[Angel Torres] 17:07:29
+It's going to be like safe work, because that's the part that that's going to be graded on, because you need to see… you need to see that. I have a list
+
+[Aida] 17:07:37
+Yeah, EDA for building structure and energy use did you do?
+
+[Angel Torres] 17:07:41
+I have… again, it's in the… you can see it in the pull request. I'll pull it up right now.
+
+[NOUSHIN HAQUE] 17:07:43
+Yeah, did I…?
+
+[Angel Torres] 17:07:45
+So for this one
+
+[NOUSHIN HAQUE] 17:07:46
+close it or something?
+
+[Angel Torres] 17:07:48
+Yeah, we'll get to that. I mean, you can view ammunition if you want
+
+[Aida] 17:07:52
+No, but when did you do this?
+
+[NOUSHIN HAQUE] 17:07:53
+Which one? Right now?
+
+[Angel Torres] 17:07:55
+I did this, I did this a month ago. Like I did this a while like a long time ago. I purely did this because I wanted to make sure, because remember, when I did the validation and for the complaints and the violations, I needed to have something consistent with the bins and the labels, right? This was purely
+
+[NOUSHIN HAQUE] 17:07:57
+Oh, um
+
+[Angel Torres] 17:08:11
+This was a very short thing.
+
+[Aida] 17:08:13
+Oh, so it's on EDA, okay, okay, okay, okay. Alright, okay. It's two cells
+
+[Angel Torres] 17:08:16
+Well, no, no, no. I mean, the thing is that it was for Data Wrangler. That's what I'm saying. It's an EDA because it's considered like filtering. Because again, the reason why it's called EDA is because if you look in the readme
+
+[Angel Torres] 17:08:26
+Right? Anything Jupyter Notebook that you make that falls under… it's either zero EDA, which, again, is exploring data
+
+[NOUSHIN HAQUE] 17:08:33
+Yeah.
+
+[Angel Torres] 17:08:34
+Baseline model, all right? No
+
+[Aida] 17:08:34
+I trust you, yeah, I sure do, whatever, I'm not questioning you. I was just wondering, like, I never… I don't remember going through an EDA with you, so yeah, yeah.
+
+[Angel Torres] 17:08:40
+I did it. Again, the reason why, yeah, the reason why I didn't make it was because again.
+
+[Aida] 17:08:43
+I got it. Got it, got it, got it.
+
+[Angel Torres] 17:08:45
+Alright, alright. Now, the
+
+[Angel Torres] 17:08:49
+What was I talking about now? The poll work… no, you asked about commits, you asked
+
+[NOUSHIN HAQUE] 17:08:50
+I have to send you my naming convention's in crazy, yeah. Like, for the naming conventions for later, I have to make sure that I'm not writing, like, crazy.
+
+[Angel Torres] 17:08:53
+I'm sorry?
+
+[Angel Torres] 17:08:57
+Yeah, please, please pay very close attention because then when I go back and I'm because I told this Nushin earlier, I'm going to go on a virtual machine and make a Google collab session, and I'm going to clone the entire repository. And then I'm going to run it using just the instructions from there.
+
+[NOUSHIN HAQUE] 17:09:03
+Yeah.
+
+[NOUSHIN HAQUE] 17:09:12
+Gotcha.
+
+[Angel Torres] 17:09:13
+If I cannot run a model, or if I cannot run an EDA, I'm either going to spam messages and be like, hey, this thing needs to run. I'm making these changes of it just so that way you know or something like that because otherwise, you know, stuff won't
+
+[NOUSHIN HAQUE] 17:09:24
+Yeah, yeah, yeah.
+
+[NOUSHIN HAQUE] 17:09:27
+Yeah, no, he… for him, he's especially gonna want to…
+
+[Angel Torres] 17:09:29
+That's fine.
+
+[NOUSHIN HAQUE] 17:09:31
+So, yeah.
+
+[Angel Torres] 17:09:31
+That's why… that's why I'm just… that's what… well, that's why it's pretty important. Anyway.
+
+[Aida] 17:09:34
+Why
+
+[Angel Torres] 17:09:36
+The question that you had about what a pull request has to entail. So, the pull request is only if you were to, after you make a couple of commits to a branch. You want to close that branch. Actually, it's not even that, you…
+
+[NOUSHIN HAQUE] 17:09:40
+Yeah.
+
+[Angel Torres] 17:09:49
+They're two separate things. You put the changes that you've made in that outside branch, and you want to add them to the main branch
+
+[Angel Torres] 17:09:57
+That's what a pull request does. And then you have to
+
+[Aida] 17:09:59
+Yeah, so you do a commit first, and then you submit a pull request
+
+[Angel Torres] 17:10:01
+You don't have to do a commit
+
+[Angel Torres] 17:10:05
+That is typically the order in which you're doing because usually, right, you only make a pull request if you want to add something that you think should be in the main
+
+[Aida] 17:10:10
+That was my understanding. Okay, great, so that's… that's… we commit first.
+
+[Angel Torres] 17:10:12
+Yes.
+
+[Angel Torres] 17:10:13
+I should also note… yeah, I should also note that you don't need to make a commit in order to make a pull request. Like, if you really wanted to, you could take a different branch that doesn't have work, updated work, and you could make a pull request out of that.
+
+[Angel Torres] 17:10:25
+I suggest not doing that because it's much easier to just make a new branch, make changes, and then request off of that, just because it makes the tree a lot easier, right? Because, like, if you notice the tree on the lower left-hand corner, right, I can check wherever, based on the name of the pull request that, you know I put in. For example, the one earlier
+
+[Angel Torres] 17:10:45
+I was showing Nution earlier about how I was changing, let me move this up
+
+[Aida] 17:10:50
+Wait, wait, wait, wait, wait, wait, wait. Okay, I'm sorry. I'm just confused. So you're running through right now and showing us how to commit
+
+[Aida] 17:10:57
+Is that what you're doing?
+
+[Angel Torres] 17:10:58
+No, no, I'm doing how to do a pull request. I did commit earlier in the previous meeting. I mean, I could do it again. I can put
+
+[Aida] 17:11:00
+Pull request, yes. Yes.
+
+[Aida] 17:11:03
+No, I don't mind, because I'm just gonna do it straight from my desktop, because we're just… that's the point. Me and Nuchen are just uploading from fresh, so we don't really have to do
+
+[Aida] 17:11:12
+From
+
+[NOUSHIN HAQUE] 17:11:13
+Like, making people…
+
+[Aida] 17:11:14
+Visual Studio code
+
+[Angel Torres] 17:11:17
+Okay, but like
+
+[Aida] 17:11:19
+We can commit from the desktop, and then we can submit a pull request also from within.
+
+[Angel Torres] 17:11:25
+You can do that. However, the only thing okay, the only thing I would caution you is because you know
+
+[Angel Torres] 17:11:34
+Yeah, you can do it that way. Lowkey, I feel like it's going to be harder work. Believe it or not.
+
+[NOUSHIN HAQUE] 17:11:37
+I think so, too. I was like, can I just go the committee way?
+
+[Angel Torres] 17:11:39
+I'm telling you, it's gonna be harder work, because everything there, right? You're gonna have to make sure that, you know, there are… you know how easy it was to assign myself and to add you guys for reviewers? I feel like that's gonna be harder in the online. Also, if you don't like that either, if you don't want to do Visual Studio code.
+
+[NOUSHIN HAQUE] 17:11:41
+Yeah.
+
+[NOUSHIN HAQUE] 17:11:49
+Yeah.
+
+[Angel Torres] 17:11:55
+You don't have to do it in Visual Studio Code. If you are in… if you're currently logged in to the website
+
+[NOUSHIN HAQUE] 17:12:00
+Yeah.
+
+[Angel Torres] 17:12:01
+And you are looking at the repository. You could press the period button, and if you press the period button, it will put up, a very lightweight
+
+[Angel Torres] 17:12:11
+Visual Studio Code Editor in here, and you can add changes within here
+
+[NOUSHIN HAQUE] 17:12:15
+Yeah.
+
+[Angel Torres] 17:12:17
+You could do that as well. You have that option too. I'm just saying, I personally think it's easier to do it in Visual Studio Code because then you can keep track of what stuff that you have been doing
+
+[NOUSHIN HAQUE] 17:12:21
+Interesting online.
+
+[Angel Torres] 17:12:29
+Right? Because on top of that, you also have to keep track of the different experiments that you have been doing. That's also in the PDF that I attached that the professor added earlier.
+
+[NOUSHIN HAQUE] 17:12:36
+Right.
+
+[Angel Torres] 17:12:38
+It wasn't a really long, section of the document. I can pull that up if you want to see that as well.
+
+[Aida] 17:12:42
+We just want to go through commits now, though, well, wouldn't that maybe be a better, like we actually start
+
+[Aida] 17:12:48
+Committing
+
+[Angel Torres] 17:12:49
+I mean, I mean, I just did a command. I'll do another commit
+
+[Aida] 17:12:50
+Together
+
+[Aida] 17:12:53
+No, but my I thought I thought the point was we just start committing like let's just start doing it
+
+[NOUSHIN HAQUE] 17:12:58
+Yeah, but we have to, like, fix all our, uh, our naming conventions, and, like, the actual, um, what's it called? Like, we have to figure out where it goes in the right places.
+
+[Angel Torres] 17:12:59
+Okay, but
+
+[Angel Torres] 17:13:04
+That sounds
+
+[Angel Torres] 17:13:06
+Yeah, that's what I'm saying. The naming convention needs to be consistent. For example.
+
+[Aida] 17:13:10
+Yes, but
+
+[Aida] 17:13:11
+I guess I'm just wondering, like, what
+
+[Aida] 17:13:16
+Okay, yeah, I was just saying maybe we should just start committing
+
+[NOUSHIN HAQUE] 17:13:19
+No, I agree.
+
+[Aida] 17:13:20
+like, me and Nushin just start doing that now and speak to you as we do it, but, like, work on that now.
+
+[Angel Torres] 17:13:24
+No, I
+
+[Angel Torres] 17:13:25
+Okay, okay. I understand that. But the thing is what we were doing earlier is
+
+[Aida] 17:13:30
+Yeah.
+
+[Angel Torres] 17:13:31
+Right? Earlier, earlier, actually I'll pull it up in VS Code because for me that's easier to see the side by side, right? Right earlier you had when you were importing the raw data from the NYC open data set, right? You were renaming it to LL 84
+
+[Angel Torres] 17:13:48
+Underscore raw right under like the download section. I changed it such that it can be relative, because it can't be from your machine. It needs to be from the import path
+
+[Aida] 17:13:53
+Yeah.
+
+[Aida] 17:13:58
+Yes, yes, yes, yes, that I know, yes.
+
+[Angel Torres] 17:13:59
+So I changed… I changed this so that way it shows, you know, import. Now, obviously, this is a bad naming convention because I was just renaming it to whatever the download file was.
+
+[Angel Torres] 17:14:10
+Later on, I wrote down in the requirements that in order to avoid this, right, we need to rename it into something consistent. So, I put here that, you know, as a later, you know, to-do, is that we're gonna rename anything that's, like.
+
+[Angel Torres] 17:14:23
+When you download from the NYC open data set, you're going to rename the downloaded file to be LL84_raw.csv. So that way, lowercase l, by the way, so that way
+
+[Angel Torres] 17:14:35
+All the user has to do is do that, because anytime the user downloads something, the data itself is changing, and I've seen that day by day with the violation of complaints.
+
+[NOUSHIN HAQUE] 17:14:44
+Yeah.
+
+[Angel Torres] 17:14:47
+That has to be like consistent through your models and also the experiments. Now, Newton also showed me that or showed me that when she was running through the models
+
+[Angel Torres] 17:14:56
+After the data has been cleaned, she named it
+
+[Aida] 17:14:59
+It's clean
+
+[Angel Torres] 17:15:00
+Yeah, after it
+
+[Aida] 17:15:00
+It's LLA 4 underscore clean.
+
+[NOUSHIN HAQUE] 17:15:02
+Yeah.
+
+[Angel Torres] 17:15:03
+Yeah, exactly right. Newshad called it LL 84, which is different from LL84 clean. Now, I was waiting for you to get on so that way we can get this cleared up.
+
+[Aida] 17:15:04
+Yeah.
+
+[Angel Torres] 17:15:15
+So, as of right now, we had LL underscore raw, and then after it has been cleaned, it was just called LL84. And then that's it, right? Then that name just gets used for all the models.
+
+[Aida] 17:15:15
+I think we should
+
+[Angel Torres] 17:15:27
+Once that has been done, right, and then you then say, okay, then I need the validation data set to check the bins, right? I called it under… I have it right here
+
+[Aida] 17:15:37
+So, do I have to change my script so it's not LL84 underscore clean?
+
+[NOUSHIN HAQUE] 17:15:41
+Yeah, I'm gonna change it to this LLE4.
+
+[Angel Torres] 17:15:42
+Yes, yes. Everyone is doing this because otherwise, I mean, okay, Loki, if you really didn't do it, I would end up having to go through and read through every script.
+
+[NOUSHIN HAQUE] 17:15:49
+Yeah, but that's also…
+
+[Aida] 17:15:50
+No, but my question is if Nucien has LL 84 underscore clean and I have LL 84 underscore clean, why are we both changing it?
+
+[Angel Torres] 17:15:57
+There were different. You had capital L, she had lowercase l
+
+[Aida] 17:16:01
+No, I didn't
+
+[NOUSHIN HAQUE] 17:16:04
+I had… I had uppercase L, I think, too.
+
+[Angel Torres] 17:16:06
+Okay, then you had upgrades. The point is, they were two different things.
+
+[NOUSHIN HAQUE] 17:16:08
+Yeah, it's just too different, yeah.
+
+[Angel Torres] 17:16:10
+They were not… they were not consistent, which is why I could not run it from my machine
+
+[NOUSHIN HAQUE] 17:16:14
+Yeah.
+
+[Angel Torres] 17:16:15
+That's what I'm getting… that's what I'm getting at.
+
+[Aida] 17:16:16
+I guess my point… the reason why I'm confident that I'm fine is because I'm the one that made the cleaning script, and I'm the one that named that convention, and I've been following that same convention, so I don't think I have to change anything.
+
+[Angel Torres] 17:16:29
+No. No, okay, but the thing is, every time you had it, you had it under your… you didn't have it in relative path. It was always on your download
+
+[Aida] 17:16:34
+Yeah, I know, I know, I understand. I'm just saying, I don't need to go in there and change the name LLA4 in my own. That was what I was getting at.
+
+[Angel Torres] 17:16:43
+It doesn't matter. Like, okay, but the way you import it, it matters more because if it's just
+
+[Aida] 17:16:48
+Yeah, so I'm
+
+[Aida] 17:16:49
+I'm not disagreeing with you on changing the importation line. I was just saying you said that we need to change the name to match, and I'm saying I think I'm already fine with that. That was my only comment. That's it. That's it.
+
+[NOUSHIN HAQUE] 17:17:01
+Yeah, no, I think you're right. It's just, like, when we, uh, when, I guess, when Grossberg downloads all this stuff, and he runs it for himself, like, it needs to be, like, all the same names, because, like, I have… I made, like,
+
+[Aida] 17:17:12
+Guys, guys, I understand, I understand. I'm saying LL84 underscore clean
+
+[Aida] 17:17:18
+is how it's written in all of my scripts.
+
+[NOUSHIN HAQUE] 17:17:20
+No, wait, wait, but I have, like, a different version.
+
+[Angel Torres] 17:17:20
+Okay.
+
+[Angel Torres] 17:17:22
+But Nutian has different, that's what I'm saying. So I want to have it so that way he only has to have one LL84, and then one LL84 underscore raw, so that way
+
+[Angel Torres] 17:17:33
+whatever raw
+
+[Angel Torres] 17:17:35
+Like, when he downloads it, and he… that's like the raw data raw CSV, he can run both your models and nuchen's models, and both your cleaning
+
+[NOUSHIN HAQUE] 17:17:36
+Yeah.
+
+[NOUSHIN HAQUE] 17:17:43
+If you want to… if you want to make it simpler, we can leave it at LO84, and I can just change mine, because it's just one number.
+
+[Aida] 17:17:44
+I understand that
+
+[NOUSHIN HAQUE] 17:17:50
+off, but it's up to you.
+
+[Aida] 17:17:52
+What is it currently, what did you choose to name the clean one?
+
+[NOUSHIN HAQUE] 17:17:55
+Like, I just said LL84clean 1, because it was just another version of yours.
+
+[Aida] 17:17:59
+No, Angel, what did you choose to name it for the repository?
+
+[Angel Torres] 17:18:05
+I have not changed it because I don't have the models. You guys haven't committed the models in here yet. Now, before that, I wanted to say, OK, because again
+
+[Angel Torres] 17:18:14
+That hasn't been changed yet. I was… originally had just building underscore structure slash underscore energy use, because I just needed some naming convention. I can get rid of that easily, because
+
+[Angel Torres] 17:18:23
+On VS Code, I can do control F and then
+
+[Angel Torres] 17:18:25
+replace all building underscore structure underscore energy use, and then replace it to LLA4. That's fine, because I can easily do it on my end. What I'm trying to get at is for your models and Newton's models and your EDA and Newton's EDAs, there were different names
+
+[Aida] 17:18:39
+No, no, guys, I understand that. I was just asking what you had chosen as the set name because I thought I had already been using it. We can move on from this. That's it. Done.
+
+[NOUSHIN HAQUE] 17:18:49
+Yeah, yeah. Just making sure we don't have, like, some updates. Yeah, yeah.
+
+[Angel Torres] 17:18:51
+Okay, it was LL 84. It was just LL 84. That was it. That was the clean one. LLA4.
+
+[Angel Torres] 17:18:57
+Like lowercase, L, April.
+
+[Aida] 17:18:58
+Okay, that's what I need to hear. Thank you. Moving on.
+
+[Angel Torres] 17:19:01
+Okay, then
+
+[Angel Torres] 17:19:03
+for the commits, right? The commits, you can put as many quits as you, like, need to. They just need to be on a different branch. When you finish with the commits, and you want to close that branch from whatever branch you made, then you pull it into
+
+[Aida] 17:19:04
+Jesus Christ
+
+[Angel Torres] 17:19:18
+Maine, and then you make a pull request from there. Make sure that you add yourself as, you know, that was you assigned, like, you made the pull request yourself, and then put Nushin and I for the reviewees, so then we can look at it.
+
+[Aida] 17:19:29
+Okay, I'm going to start doing stuff.
+
+[Angel Torres] 17:19:32
+Okay, but like, wait, wait, wait, wait until we make the new branch because we haven't. I'm currently
+
+[Angel Torres] 17:19:38
+Close this pull request first that I had just made earlier, and then make a new branch for that. Because as of right now, all the other branches, there's several commits behind from the main and the one I just made the pull request to.
+
+[NOUSHIN HAQUE] 17:19:41
+Okay.
+
+[NOUSHIN HAQUE] 17:19:50
+So, I should just… should I just close that with that comment? Um…
+
+[Angel Torres] 17:19:51
+So we're gonna make a new branch from there
+
+[Angel Torres] 17:19:54
+Close with a comment saying that we reviewed it over and then, oh, just say that we did it together in the Zoom meeting as well. So then that way, because the transcript will be
+
+[NOUSHIN HAQUE] 17:19:58
+Yeah, I just said thanks for…
+
+[Angel Torres] 17:20:06
+The transcript will be over here, and then the… he can view that, you know, it was done through there. Just say that this was, like, a demo, or, like, whatever.
+
+[NOUSHIN HAQUE] 17:20:12
+Okay, so I'm just gonna leave a comment, just like, this was also discussed in a Zoom meeting.
+
+[Angel Torres] 17:20:18
+Yeah, yeah, that seems good. Yeah, this was discussed in a Zoom meeting to get a naming convention cleared
+
+[NOUSHIN HAQUE] 17:20:23
+Yeah, to get…
+
+[NOUSHIN HAQUE] 17:20:26
+Inventions clear.
+
+[NOUSHIN HAQUE] 17:20:28
+And then I'm just gonna close with comment.
+
+[NOUSHIN HAQUE] 17:20:32
+That, uh, pull request.
+
+[Angel Torres] 17:20:35
+Let me check. It should be
+
+[Angel Torres] 17:20:38
+Because the difference between review and comment, let me check. If I go to
+
+[NOUSHIN HAQUE] 17:20:41
+Yeah, because there's clothes with common and just common, like, that's all I think that was added, because we're just, uh, reviewer.
+
+[Angel Torres] 17:20:49
+Okay, you should see a button that says merge pull request that like should say
+
+[NOUSHIN HAQUE] 17:20:52
+Yeah, it doesn't allow me to do it yet.
+
+[NOUSHIN HAQUE] 17:20:54
+Until I…
+
+[Angel Torres] 17:20:57
+Did you… did you… did you look at the review? Like, you actually need to go through the files to see it. You can't just
+
+[Angel Torres] 17:21:05
+You can't just, like, close a pull request over there. That's another rule that he put in. You actually have to go through the files themselves
+
+[Angel Torres] 17:21:10
+If you want, you can also share your screen, so then we can show up from there if you want
+
+[Aida] 17:21:14
+The EDA housing complaints, is that what you're trying to emerge?
+
+[Angel Torres] 17:21:18
+Yeah, currently doing the EDAs for housing complaints and violation and update.
+
+[Aida] 17:21:18
+That's what you're trying to
+
+[Aida] 17:21:20
+Yeah, we have updated instructions that the user who clones the repository has to run the EDAs
+
+[NOUSHIN HAQUE] 17:21:27
+Because I think this is at least one approving review is required.
+
+[NOUSHIN HAQUE] 17:21:31
+But that's all.
+
+[Angel Torres] 17:21:32
+Yeah.
+
+[Angel Torres] 17:21:33
+No, no, that's what I'm saying, you have to go review. I mean, if either one of you wants to share your screen, second
+
+[Aida] 17:21:35
+I can add a comment. Let's see
+
+[NOUSHIN HAQUE] 17:21:37
+Yeah, because I was like, I can just comment, and she could, like, merge it if she could.
+
+[Angel Torres] 17:21:39
+Well
+
+[Angel Torres] 17:21:42
+Okay, but the comment doesn't do it. You need to actually click on the review button.
+
+[NOUSHIN HAQUE] 17:21:46
+Yeah, for some reason, that doesn't… let me know if you want me to share, or she…
+
+[Angel Torres] 17:21:51
+I mean, either one, it doesn't really matter
+
+[NOUSHIN HAQUE] 17:21:54
+Let me see if you can see it. Like, this is how it looks for me.
+
+[Angel Torres] 17:22:02
+Okay, so it says request a review. So then you click on add your review
+
+[NOUSHIN HAQUE] 17:22:07
+Okay, let me just…
+
+[Angel Torres] 17:22:12
+Yeah.
+
+[Aida] 17:22:12
+Add your review
+
+[Angel Torres] 17:22:14
+Okay, and then after that, then you look at this and then you submit
+
+[Aida] 17:22:18
+Yeah, submit review
+
+[NOUSHIN HAQUE] 17:22:19
+Leave that.
+
+[Angel Torres] 17:22:20
+And then put a comment. All right, and then
+
+[Aida] 17:22:21
+Oh, okay.
+
+[NOUSHIN HAQUE] 17:22:24
+I thought I'll just submit review?
+
+[Angel Torres] 17:22:26
+Wait, hold on, let me see. Comet
+
+[Aida] 17:22:26
+Well, no, set it to approve, not comment. And then set it to approve and then you leave your comment.
+
+[NOUSHIN HAQUE] 17:22:27
+approved, right? Yeah.
+
+[Angel Torres] 17:22:30
+Yeah, yeah. And approve merging the changes, yeah
+
+[NOUSHIN HAQUE] 17:22:32
+Just like that.
+
+[Angel Torres] 17:22:34
+Yeah, so approve, submit, review.
+
+[Angel Torres] 17:22:39
+Okay, now that you actually put the root and you accept, then you can merge pull request.
+
+[Aida] 17:22:40
+Yeah
+
+[Aida] 17:22:44
+Yeah.
+
+[Angel Torres] 17:22:45
+Yeah.
+
+[Angel Torres] 17:22:47
+And then you can put another thing about saying, we looked at it or blah, blah, blah. Okay, now it has been merged. So now
+
+[NOUSHIN HAQUE] 17:22:51
+Mm-hmm.
+
+[Angel Torres] 17:22:53
+You can actually close the branch. I think there should be a… I don't know if you go towards the bottom
+
+[NOUSHIN HAQUE] 17:22:57
+Click this one. Delete.
+
+[Angel Torres] 17:22:58
+If it's not there. Yeah, so yeah, now you can delete the branch. Now that it has been merged, you can delete the branch. Okay, the branch has been deleted. So then now, and then you, like, we all get a notification, or at least I have a notification for it.
+
+[NOUSHIN HAQUE] 17:23:05
+Okay.
+
+[NOUSHIN HAQUE] 17:23:09
+Mm-hmm.
+
+[Aida] 17:23:11
+Yeah, okay.
+
+[Angel Torres] 17:23:11
+You can then go back to code, and then you'll see that, okay, it's done. Now
+
+[Angel Torres] 17:23:17
+I'll show you guys how to delete the branch, because now, online, it has been deleted
+
+[NOUSHIN HAQUE] 17:23:21
+Mm-hmm.
+
+[Angel Torres] 17:23:23
+But now we need to delete it from green. I'm not ordering anything from Amazon, so.
+
+[Aida] 17:23:23
+Right
+
+[Angel Torres] 17:23:28
+Probably someone else. What was I doing
+
+[NOUSHIN HAQUE] 17:23:30
+You know the first video that we went through with the commits? I can just follow that to commit whatever file that I need to write. Do I need to do a pull request each time, or is that, like…
+
+[Angel Torres] 17:23:39
+No, no, no, no, no, no, no, no, no, no, no. So you don't have to do that. So again, I'm just showing you the example like so in the first Zoom, it was just to show you, hey, here's how you can make a commit on a branch.
+
+[NOUSHIN HAQUE] 17:23:44
+Yeah.
+
+[Aida] 17:23:48
+Among the meeting, mama
+
+[NOUSHIN HAQUE] 17:23:49
+Yeah.
+
+[Angel Torres] 17:23:49
+And then after that.
+
+[Angel Torres] 17:23:53
+You good?
+
+[NOUSHIN HAQUE] 17:23:56
+No, I think she's okay, yeah, yeah, yeah.
+
+[Angel Torres] 17:23:57
+Okay, what I was saying was first you make the commit to whatever rent you are. If you want those changes and you want to close, I mean, you don't have to close the branch, but if you want those changes to be brought onto main, that's when you make a pull request.
+
+[NOUSHIN HAQUE] 17:24:01
+Yeah.
+
+[NOUSHIN HAQUE] 17:24:07
+Yeah.
+
+[NOUSHIN HAQUE] 17:24:09
+Okay.
+
+[Angel Torres] 17:24:10
+If you're, like, a little worried about making the pull request, I mean, don't worry about it. I mean, I sent those videos, like, a while back about how to do it in, like, VS Code or, like, whatever. I mean, they're, like, 10 minutes, not even, like, that long, or whatever. You can always commit to the branch, because again, I… all of our work is relatively
+
+[Angel Torres] 17:24:26
+Parallel in the sense that it's not going to interfere. Like, stuff isn't going to be needed. The only time I'm going to need stuff is when… when I make my final script for the validation, because it's going to have to take in your model
+
+[NOUSHIN HAQUE] 17:24:36
+Yeah.
+
+[Angel Torres] 17:24:36
+and then taking that validation data set, I'm gonna have to take time and read that in when you guys commit that. What I'm gonna do now, now that we've merged the branch, is I'm gonna make two new branches. One branch for you, Nushin, and then one branch for you, Aida. And that one, all you have to do is you just make commits. You can make as many commits as you want
+
+[NOUSHIN HAQUE] 17:24:40
+Okay.
+
+[NOUSHIN HAQUE] 17:24:48
+Okay.
+
+[NOUSHIN HAQUE] 17:24:52
+Got you?
+
+[Angel Torres] 17:24:53
+Obviously, limit yourself to not making more than 10 commits in an hour, otherwise it doesn't get counted.
+
+[Aida] 17:24:56
+Yeah, and that's within the branch that you make for us.
+
+[Angel Torres] 17:25:00
+Yes.
+
+[Angel Torres] 17:25:01
+Then that's it. You don't have to do any more commitment. That's the world.
+
+[Aida] 17:25:01
+Okay, so, so why don't you… do you mind doing that, so we can start committing to that branch? Okay
+
+[Angel Torres] 17:25:05
+I am exactly so let's go from here. I'm going to show you how to delete the branch like locally, because then otherwise it's still going to be taking up time.
+
+[NOUSHIN HAQUE] 17:25:14
+Okay.
+
+[Angel Torres] 17:25:16
+Let me put. Where is it a keeps on hold on. Sorry
+
+[Angel Torres] 17:25:22
+Someone keeps on ringing a doorbell. Who's like this
+
+[Aida] 17:25:25
+I just, yeah, I,
+
+[Aida] 17:25:28
+I'm gonna be honest, I'm like really trying to work on big data. I don't want to spend too much time. That's why I missed your I don't have I don't have any notifications for messages on my computer right now, and I didn't have my phone, so I just
+
+[NOUSHIN HAQUE] 17:25:31
+Oh, I feel you.
+
+[Angel Torres] 17:25:34
+No, I am
+
+[Angel Torres] 17:25:42
+Okay, no, it's fine. It's fine. I mean, again, that's why I said, I mean, just let me know if you need
+
+[NOUSHIN HAQUE] 17:25:42
+I guess I think…
+
+[Aida] 17:25:44
+Honestly, yeah, I just feel like
+
+[Angel Torres] 17:25:45
+Let me know if you need to look something, like, that's why… that's why, because I don't wanna… I don't want it to be all on you either. Okay, let me go I'm going to show you how to delete the branch. So what you have to do, let me close this out
+
+[NOUSHIN HAQUE] 17:25:54
+Yeah, it's hard that they made this do at the same time, so, like, I'm literally doing…
+
+[Aida] 17:25:59
+No, it's… honestly, I think it's pretty fair, it's just, you know, I shot myself in the foot by not having this done earlier, so, you know, it's okay. Sorry, I'm kidding
+
+[Angel Torres] 17:26:05
+Okay, so
+
+[Angel Torres] 17:26:06
+I'm gonna put on synchronized changes. This action will pull and push commits. Okay, that's fine. I'm just doing that to like refresh what's over here
+
+[Angel Torres] 17:26:17
+I could not remove, find a remote, that's fine, because obviously the branch has been deleted. So now, I'm going to move instead of I'm going to move to the main. So I'm going to move to the main of this one. So let me go to main
+
+[NOUSHIN HAQUE] 17:26:25
+Okay.
+
+[Aida] 17:26:31
+Wait, Noush, I'm gonna be honest, Nushin, because, you know, I, you know me, I'm not too familiar with GitHub either
+
+[Aida] 17:26:37
+We can do all of this from the dash… from the website, Angel.
+
+[NOUSHIN HAQUE] 17:26:42
+No, yeah, I… I mentioned to Angel, right, but go on.
+
+[Angel Torres] 17:26:45
+Yes, you can do it, but I'm just saying, I feel like it's going to be harder. Like, look, I'm just talking about the making the branches stuff.
+
+[Aida] 17:26:50
+Almost
+
+[Aida] 17:26:52
+I'm almost certain it's not, because you could just… you could submit the… you can review the request, you can submit the issues, or… I don't know, I just
+
+[Angel Torres] 17:27:00
+You can do that. But the thing is, okay, the reason why I'm still looking at VS Code is because you can see the side-by-side changes while you're actively making those changes or whatever. The issue is I just want to make sure that you guys are able to see the separate branches and stuff because again, I think it's easier.
+
+[NOUSHIN HAQUE] 17:27:12
+Yeah.
+
+[Aida] 17:27:14
+Okay.
+
+[Angel Torres] 17:27:15
+Again, you do you, I mean, like, those videos are out there, you could
+
+[NOUSHIN HAQUE] 17:27:17
+I just don't want to mess his structure up, because he's so specific. That's my only…
+
+[Angel Torres] 17:27:21
+Yeah, that's what I'm saying. I'm just doing this very specifically
+
+[Aida] 17:27:23
+I don't understand, though, your argument is that it lets you see everything side by side. If you're doing it on the web, you can still see everything like it updates as well
+
+[Angel Torres] 17:27:31
+No, but you won't be able to edit
+
+[Angel Torres] 17:27:33
+You won't be able to edit and run it. Like, the reason why I knew that stuff wasn't working was because I was running it in VS Code, and I could view multiple branches at the same time. When you're doing it online, it's not like the browser has access to your Python.
+
+[Angel Torres] 17:27:47
+Like, it can also tell what version of library that you're using, or what access… also, you see this part where, like, it's grayed out, like, the folders here? You can't view that in the online, because specifically, there were instructions in the .gitignore.
+
+[Angel Torres] 17:28:00
+So you can only see that when you open the Git repository in your directory. You cannot see this online. Like all of this in terms of the filtering and the raw data sets and the name convention, you cannot see that online. You can only see that in VS Code. That's why I'm like making a big effort of just saying.
+
+[Angel Torres] 17:28:18
+Guys, try doing VS Code, because then you can keep track of. Because, for example, Notion earlier, I asked Nution earlier when she said, okay, here I made this clean LL48 CSV, and it was downloaded to save, or it was saved to downloads
+
+[Angel Torres] 17:28:33
+And then I said, okay then
+
+[Aida] 17:28:35
+0048
+
+[NOUSHIN HAQUE] 17:28:36
+Oh, LO84.
+
+[Angel Torres] 17:28:38
+I'm sorry, LLA4. I'm sorry, LA4.
+
+[Aida] 17:28:38
+Okay, I'm just saying, yeah
+
+[NOUSHIN HAQUE] 17:28:40
+That's okay.
+
+[Angel Torres] 17:28:40
+Anyway, I'm running on fumes here. Anyway, LLA4.
+
+[Aida] 17:28:43
+No, it's okay, I thought that you… I saw, I will say you had that written in your markdown, I think you… you just confused it, I wasn't gonna point it out, because I was like, it's a typo, but just so you know.
+
+[Angel Torres] 17:28:52
+Put that on a comment, put that on a comment, put that on a comment. Put that on the comment.
+
+[Aida] 17:28:54
+Oh, oh, for real? For real? Because I saw it said LL4A
+
+[Angel Torres] 17:28:56
+I'm being serious. No, no, no, I'm being serious. Put that on a comment because then it keeps, again, keep me on check. I mean, there's only so much I can keep track of.
+
+[Aida] 17:29:01
+Whatever
+
+[Angel Torres] 17:29:06
+What was I saying? Yeah, right? So Newton made a new clean data set off of the raw stuff, and it downloaded to the users
+
+[Angel Torres] 17:29:13
+download, you know, directory. That can't happen because we need it to be under this folder data slash processed, right? It needs to be put there. You can only view if it works if you're in VS Code. You can't check that with the online stuff
+
+[Angel Torres] 17:29:28
+This is especially important because you guys, since you guys are doing the model stuff, you're going to be downloading a bunch of clean CSVs and clean outputs. If it gets outputted to your local download, that's going to be useless. It needs to be under either the models over here, under .gitkeep. And you can again, you can only view it
+
+[Angel Torres] 17:29:46
+In VS Code, not the online browser. So that's why. So yes, uploading
+
+[Angel Torres] 17:29:53
+Yeah, it's probably easier to do it in, over there. But to get the full thing about the whole like keeping track of these guys
+
+[Aida] 17:29:56
+Yeah, yeah. All right
+
+[NOUSHIN HAQUE] 17:30:00
+Yeah.
+
+[Angel Torres] 17:30:02
+Only do that in VS Code
+
+[Angel Torres] 17:30:04
+I mean, unless you have some other editor
+
+[Aida] 17:30:04
+Okay, I see, I see. I was just trying to really understand, you know, I got it, I got it.
+
+[Angel Torres] 17:30:08
+Yeah, yeah. Okay. All
+
+[Angel Torres] 17:30:11
+All right, what was I doing from here? Deleting, showing how to delete the branch. Okay, so once we deleted the online repository branch, right? So I'm going to put here, I'm going to put delete
+
+[Angel Torres] 17:30:21
+and I'm going to put delete branch. Now, you don't have to worry about delete remote branch, because again, you shouldn't already deleted the remote branch that's been deprecated. So I'm going to put delete branch, and then I'm going to choose EDA for Housing Complaints and violations, because again, it was already merged already, so I'm going to delete it
+
+[NOUSHIN HAQUE] 17:30:35
+Okay.
+
+[Angel Torres] 17:30:36
+Boom, it's been deleted. That's it. Now let's make new branches for you guys. All right, so
+
+[Aida] 17:30:38
+Okay.
+
+[Aida] 17:30:41
+Okay, cool, cool.
+
+[Angel Torres] 17:30:42
+Let's make a new branch. You can easily do that from main. And I'm going to pick create new branch from. So I'm going to make new branch from, and then I'm going to put it off of
+
+[Aida] 17:30:51
+You can just models, Nutian models or something.
+
+[Angel Torres] 17:30:55
+Right, right, right. Before I go with that, if you check it out, look, if you know this name, it says one month ago. So I know that I currently do not have the most up-to-date online repository. So what I'm going to do is I'm going to go to my Git, like the source control, and I'm going to click on fetch
+
+[Angel Torres] 17:31:10
+Fetch is going to then make sure that everything I'm pulling in up to date status for all my online repository. Now if I click on main, I'm sorry, what did you say?
+
+[NOUSHIN HAQUE] 17:31:17
+In this… in this area, you get to commit, fetch, uh, pull requests.
+
+[NOUSHIN HAQUE] 17:31:21
+Right, okay.
+
+[Angel Torres] 17:31:22
+You can do everything. You can do everything. Yeah, you can do everything. Git like source control is where you do everything. If you want to view like individual pull requests, you can look under the GitHub and then you can see, for example, I can see your previous pull requests that you had made a while ago, and I can make comments on it. In fact, I'll make a comment later saying that
+
+[NOUSHIN HAQUE] 17:31:25
+Yeah.
+
+[Angel Torres] 17:31:38
+We've gone over naming convention and how, like, this is a couple commits behind, we're just gonna deprecate this branch and then move on from here.
+
+[NOUSHIN HAQUE] 17:31:43
+Yeah, thank you.
+
+[Angel Torres] 17:31:46
+What was I gonna say? Okay, back to back to the new branch. If I go to source control and I click on main, now if I go to main, look, now main says nine minutes ago instead of one month ago. So now I'm looking at the most recent
+
+[NOUSHIN HAQUE] 17:31:48
+So the cradle branches.
+
+[NOUSHIN HAQUE] 17:31:50
+Yeah.
+
+[NOUSHIN HAQUE] 17:31:58
+Right.
+
+[Angel Torres] 17:32:02
+Online updated repository. So I'm going to click on So I know that I can click new branch from
+
+[Angel Torres] 17:32:09
+I'm going to click on origin name
+
+[NOUSHIN HAQUE] 17:32:11
+Mm-hmm.
+
+[Angel Torres] 17:32:13
+And then we need to make a new branch name for it. So which branch do you guys want to be named called?
+
+[NOUSHIN HAQUE] 17:32:18
+Uh, you could literally just name it after our names, I don't know, you can say just Notion, um…
+
+[Angel Torres] 17:32:23
+Okay, Nushin, I'll put model. So like Nushin hyphen model that will be the new branch. So Nushin, just work on that branch. I'll click enter
+
+[NOUSHIN HAQUE] 17:32:24
+Open scripts.
+
+[NOUSHIN HAQUE] 17:32:27
+AI.
+
+[NOUSHIN HAQUE] 17:32:30
+Yeah.
+
+[Angel Torres] 17:32:33
+Branch has been made. And then if we look in the upper left-hand side, it says publish branch. So I need to publish the branch because currently I have the local needs to make it public. So I'm going to publish the branch
+
+[Angel Torres] 17:32:44
+Synchronized changes
+
+[NOUSHIN HAQUE] 17:32:46
+Aren't you?
+
+[Angel Torres] 17:32:47
+Okay, right here. And then see if you notice on the lower right hand side, I can actually make a pull request. Even though I didn't make any commits, I can still make a pull request. That's why commits don't mean you may have a pull request. Pull requests don't mean you made a commits. You just usually do it in commit, then pull request order. Let me make Iidas
+
+[Angel Torres] 17:33:04
+Nick, create new branch from
+
+[Angel Torres] 17:33:08
+origin main that was from 10 min ago, and the branch will be called IADA hyphen, let's just call it model. Okay, that'll be the new name
+
+[Angel Torres] 17:33:18
+Enter
+
+[Angel Torres] 17:33:18
+And then publish that branch as well, publishing the branch
+
+[Angel Torres] 17:33:23
+Okay, and then
+
+[Angel Torres] 17:33:27
+Okay, great. Now, if I go to here, code, I should see it here
+
+[NOUSHIN HAQUE] 17:33:34
+10 minutes ago, yeah.
+
+[Angel Torres] 17:33:35
+Refresh
+
+[Angel Torres] 17:33:37
+Yep, and then I see both new model and then Ada model. Okay
+
+[NOUSHIN HAQUE] 17:33:39
+Okay, got it.
+
+[NOUSHIN HAQUE] 17:33:43
+And then we just commit anything, um, of our…
+
+[Angel Torres] 17:33:46
+Yes, so new changes commit to your branches. You don't have to worry about making pull requests as of yet. You only have to make a pull request if you say, okay, then I made all these changes
+
+[NOUSHIN HAQUE] 17:33:48
+Yeah.
+
+[Angel Torres] 17:33:57
+I would like these to be added to main.
+
+[Angel Torres] 17:34:01
+Now, as you're committing these, make sure you publish the commits, so then that way I can see, right, in this case, okay, then I see, like, the model that they're using, and the script. Let me adjust my script, so that way I can then later tag it on, because my validation dataset has been changed
+
+[NOUSHIN HAQUE] 17:34:13
+Right.
+
+[Angel Torres] 17:34:16
+Because of the feedback that we got from Dr. Brian Van Vanholt. So I'm going to be doing that on my end. I'm going to make a new branch for myself called Angel validation data validation data set, or whatever. This is going to be specifically for what I'm working on
+
+[NOUSHIN HAQUE] 17:34:21
+Okay.
+
+[NOUSHIN HAQUE] 17:34:27
+Okay.
+
+[NOUSHIN HAQUE] 17:34:30
+Do I upload any of my scripts in there, or is it just model-specific ones?
+
+[Angel Torres] 17:34:31
+And then
+
+[Aida] 17:34:33
+Yeah, I'll do my first mint, let's see
+
+[Angel Torres] 17:34:36
+Okay, hold on. Before we do this, I'm going to make a new meeting because we're just at 39 minutes because I can only make the 40 minute marks. I'm going to save the transcript
+
+[NOUSHIN HAQUE] 17:34:41
+Yeah.
+
+[Angel Torres] 17:34:43
+And then I'm going to make a new meeting, so that way we can continue, you know, talk about this. Okay.
+
+[NOUSHIN HAQUE] 17:34:46
+Yeah, okay.
+
+[Aida] 17:34:47
+Okay.
+
+[Angel Torres] 17:34:47
+Let me go, shoot, let me go back here, make this in full screen
+
+[Angel Torres] 17:34:55
+Transcript. Okay, save transcript. I'm gonna end the meeting afterwards, I'll make a new meeting.
+
+[NOUSHIN HAQUE] 17:34:59
+Yeah.
+
