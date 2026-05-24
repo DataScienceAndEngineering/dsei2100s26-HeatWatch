@@ -12,7 +12,7 @@ Data Set for the Building Structure and Energy Use:
 ## Files can be found from the NYC Open DATA Website:
 For the the building structure and energy use dataset [Building Structure and Energy Use](https://data.cityofnewyork.us/Environment/NYC-Building-Energy-and-Water-Data-Disclosure-for-/5zyy-y8am/about_data)
 
-Rename the downloaded file to `building_structure_and_energy_use.csv` and place it in the `data/raw/` directory.
+Rename the downloaded file to `LL84.csv` and place it in the `data/raw/` directory.
 
 ** We shall be renaming the building_structure_and_energy_use.csv to LL84.csv
 
@@ -34,6 +34,8 @@ Rename the downloaded file to `housing_violations.csv` and place it in the `data
 To reduce the size of these datasets, since they are quite large, we applied filters on the NYC Open Data Website before downloading the raw files since we only need a subset of the data for our project. The filters we applied are as follows:
 - For the Building Structure and Energy Use Dataset, we made no changes and the user can download as is from the website. 
 - For the Violations Dataset, applied the following filters in the NYC Open Data Website before downloading:
+    - Select only the following columns: "NOVDescription","BIN","ViolationStatus"
+    - Clear any rows with missing BIN values
     - Violation Status: Open
   Then Download the raw file and rename it to `filtered violations.csv` and place it in the `data/raw/` directory.
 - For the Complaints Dataset, applied the following filters in the NYC Open Data Website before downloading:

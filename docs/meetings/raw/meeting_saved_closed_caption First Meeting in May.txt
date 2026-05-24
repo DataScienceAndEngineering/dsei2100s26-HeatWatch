@@ -1,0 +1,1998 @@
+[Angel Torres] 16:06:44
+Oh, man.
+
+[Angel Torres] 16:06:46
+Why won't it work?
+
+[Angel Torres] 16:06:49
+Let me try this one. I think it's different. It's probably different.
+
+[Angel Torres] 16:07:04
+Okay, it works. Good, good, good, good, good. All right.
+
+[NOUSHIN HAQUE] 16:07:07
+Perfect, my hair's a mess. Hello, hello.
+
+[Angel Torres] 16:07:09
+Hello
+
+[Angel Torres] 16:07:11
+Hold on, let me… just the volume, because everything is super quiet. Let me go to my device manager
+
+[NOUSHIN HAQUE] 16:07:16
+No problem. I'm gonna… you can hear me, right?
+
+[Angel Torres] 16:07:17
+Hello?
+
+[NOUSHIN HAQUE] 16:07:19
+Okay, perfect. I'm gonna get my, um, my AirPods.
+
+[Angel Torres] 16:07:19
+Yeah, I can hear you.
+
+[NOUSHIN HAQUE] 16:07:23
+Just in case.
+
+[Angel Torres] 16:07:23
+Yep.
+
+[Angel Torres] 16:07:24
+It's all good
+
+[Angel Torres] 16:07:27
+Textronated…
+
+[Angel Torres] 16:07:33
+So…
+
+[NOUSHIN HAQUE] 16:07:40
+Still hear me right?
+
+[Angel Torres] 16:07:42
+Yeah, I can still hear you. Yeah, yeah.
+
+[NOUSHIN HAQUE] 16:07:43
+Okay, perfect.
+
+[Angel Torres] 16:07:45
+All right
+
+[NOUSHIN HAQUE] 16:07:45
+Just in case things didn't die, so yeah.
+
+[Angel Torres] 16:07:46
+Alright.
+
+[Angel Torres] 16:07:49
+Alright, so first thing I'm going to do is I'm going to, let me think
+
+[Angel Torres] 16:07:55
+I'm gonna open the folder for what would look like what you should be seeing in VS Code and most recent branch. And then I'll show it through there because I think I did this with AIDA already, but Loki, she probably forgot. That's okay. Let me go
+
+[NOUSHIN HAQUE] 16:07:59
+Okay.
+
+[NOUSHIN HAQUE] 16:08:04
+Yes.
+
+[NOUSHIN HAQUE] 16:08:06
+Yeah, it's been a little while.
+
+[Angel Torres] 16:08:11
+Can I share my screen? Let me go this one
+
+[NOUSHIN HAQUE] 16:08:12
+Yes.
+
+[Angel Torres] 16:08:14
+I can close… I'm on the Discord for now
+
+[NOUSHIN HAQUE] 16:08:16
+No worries. I'm just going to have the… my Visual Studio, um, code open with the repository.
+
+[NOUSHIN HAQUE] 16:08:23
+So, yeah, so it was like, just so I know, like, okay, this is it. And even I downloaded the repository again, so, like, I'm up to date with everything, you know? Like, I cloned it, but…
+
+[Angel Torres] 16:08:24
+Yeah, that's fine.
+
+[NOUSHIN HAQUE] 16:08:34
+We'll see.
+
+[Angel Torres] 16:08:39
+I'll just do the entire screen. That'll be easier. Okay. All right, great. Screen is sharing. Okay, okay, so
+
+[NOUSHIN HAQUE] 16:08:42
+Mm-hmm.
+
+[Angel Torres] 16:08:46
+Let me pull up… actually, I should also let me pull up where is it? It's called No Sleep.
+
+[NOUSHIN HAQUE] 16:08:52
+Yeah.
+
+[Angel Torres] 16:08:53
+Okay, now, if I go to the EDA, this is like, this is the one that we're working on, or I should say is like the most up to date. What I'm going to do is I'm going to show an example of me committing several things. And then I'm going to make a pull request from that
+
+[NOUSHIN HAQUE] 16:09:00
+Okay.
+
+[Angel Torres] 16:09:08
+And then
+
+[Angel Torres] 16:09:10
+You can see kind of, like, what to do from there. What we'll do then is we'll make a new branch
+
+[NOUSHIN HAQUE] 16:09:12
+Okay.
+
+[NOUSHIN HAQUE] 16:09:14
+Okay.
+
+[Angel Torres] 16:09:15
+We'll delete the previous branch that was there. You still have whatever you
+
+[Angel Torres] 16:09:20
+Committed there, right? Like, you didn't delete that file after
+
+[NOUSHIN HAQUE] 16:09:21
+Yeah, yeah, yeah. Look, I did delete, yeah, yeah, yeah.
+
+[Angel Torres] 16:09:23
+Okay, okay, so what we'll do is we'll delete the branch. The disk, or I'm sorry, the file that you created will still be there in your local git because that doesn't get deleted unless you delete
+
+[NOUSHIN HAQUE] 16:09:25
+Yeah.
+
+[Angel Torres] 16:09:35
+that local branch on your disk, so it won't be deleted.
+
+[NOUSHIN HAQUE] 16:09:37
+Right. Okay, good. Yeah, because I still see that file in the notebooks and experiments, um, uh…
+
+[Angel Torres] 16:09:43
+Okay, okay. So let me put as if, you know, I was just moving it in the first place. So let me close this. And then I'm going to open. Actually, no, here's the proper way to do it. Let me first is first you need to remove
+
+[NOUSHIN HAQUE] 16:09:44
+Yeah.
+
+[Angel Torres] 16:09:56
+The
+
+[Angel Torres] 16:09:58
+Remove the folder from the workspace
+
+[Angel Torres] 16:10:00
+And then
+
+[Angel Torres] 16:10:02
+Why is it not? Okay, it's doing it
+
+[Angel Torres] 16:10:05
+Come on, remove
+
+[Angel Torres] 16:10:08
+Did not want to move? Oh wait, hold on. Let me move this.
+
+[NOUSHIN HAQUE] 16:10:10
+When you say remove folder, the whole thing will disappear?
+
+[NOUSHIN HAQUE] 16:10:14
+Yeah. Okay.
+
+[Angel Torres] 16:10:14
+Yes, yeah, so it should look like this. Okay, so I'm just going to close Dean because I haven't adjusted anything from them. Okay, so this is as if I'm at a blank state. I literally just opening VS Code. So if I go back, I open up VS Code
+
+[NOUSHIN HAQUE] 16:10:19
+Yeah.
+
+[NOUSHIN HAQUE] 16:10:25
+Mm.
+
+[Angel Torres] 16:10:29
+Blank state. Okay, now, you open the folder to wherever you save the repository. So for me, it's saved under
+
+[Angel Torres] 16:10:39
+Actually, no, let me do it, like, officially. Well, I mean, because it's on Apple, but it's either way. But basically, you go to wherever it's stored, so for me, it's in the operating system, you, users, my name.
+
+[NOUSHIN HAQUE] 16:10:49
+Mm-hmm.
+
+[Angel Torres] 16:10:50
+Google Stream driving within my drive, OneDrive replacement, City College data science engineering
+
+[NOUSHIN HAQUE] 16:10:54
+organized.
+
+[Angel Torres] 16:10:57
+Yeah, no, I had a lot of filters for a lot of stuff.
+
+[NOUSHIN HAQUE] 16:10:58
+That's okay, mine is just documents.
+
+[Angel Torres] 16:11:01
+By machine learning within HeatWatch projects and then the GitHub. Okay, and then this right here, this is the folder where it actually exists. I have a shortcut, but I'm just showing like what I normally do. Okay
+
+[NOUSHIN HAQUE] 16:11:10
+Uh-huh. No, no, yeah, no, no, that's good, that's good.
+
+[Angel Torres] 16:11:15
+Now that it has been added, the folder has been added, and then you'll see pop up in like the lower left hand side. You should see eventually one of the branches should show up.
+
+[Angel Torres] 16:11:24
+Right, so it's still loading in.
+
+[Angel Torres] 16:11:29
+Should see… is it not going
+
+[NOUSHIN HAQUE] 16:11:30
+So, basically, all I did was open a new individual Studio Code, like, usually that's open and clean for me, like, there is no, um…
+
+[Angel Torres] 16:11:32
+I see
+
+[NOUSHIN HAQUE] 16:11:37
+like, folder open, so…
+
+[Angel Torres] 16:11:39
+-H
+
+[NOUSHIN HAQUE] 16:11:40
+I'm just gonna open the natural, like, repository with everything that we already have up, and it just has my…
+
+[NOUSHIN HAQUE] 16:11:46
+Uh, the new one that I tried committing yesterday.
+
+[Angel Torres] 16:11:50
+Yeah, you should, on the lower left-hand side, there should be a branch thing. I don't know why branch is not opening. Let me check.
+
+[Angel Torres] 16:11:57
+Again, no, the get the git is here. Why is this not
+
+[Angel Torres] 16:12:04
+Let me close and open it up again.
+
+[Angel Torres] 16:12:09
+Oh, you know what? It could be my extensions, let me check my extensions. Those probably need to be reset. Yep, there we go. So that's what it is. So, like, you should see this, like, on the lower left-hand side. So, just like a quick refresher. These are what are currently exist in the online. So, like, if you go to
+
+[NOUSHIN HAQUE] 16:12:14
+Hmm.
+
+[NOUSHIN HAQUE] 16:12:25
+Right.
+
+[Angel Torres] 16:12:26
+The repository online, these are the branches you see, and then these are the local branches. Okay, so I'm clicking on the one that says origin EDAs for housing complaints and violations, because that's the most well, I should say recent technically
+
+[NOUSHIN HAQUE] 16:12:30
+Right.
+
+[Angel Torres] 16:12:42
+You already have
+
+[Angel Torres] 16:12:44
+Actually, if I refresh this, I should see the new one that you made.
+
+[NOUSHIN HAQUE] 16:12:47
+The one that worked? Yeah, yeah, yeah.
+
+[Angel Torres] 16:12:50
+Yeah, so if I click refresh
+
+[Angel Torres] 16:12:55
+Hmm, don't see it here. Let me see. Why is it not here?
+
+[NOUSHIN HAQUE] 16:12:57
+It just is odd.
+
+[NOUSHIN HAQUE] 16:13:00
+It just says, add data cleaning. Yeah, that is just weird.
+
+[Angel Torres] 16:13:03
+Hold on, hold on, hold on, let me make sure
+
+[Angel Torres] 16:13:07
+Because it is here
+
+[NOUSHIN HAQUE] 16:13:07
+Yeah, I have it on mine, too.
+
+[Angel Torres] 16:13:09
+Oh, here's what I could do. I could just pull a poll.
+
+[NOUSHIN HAQUE] 16:13:10
+Yeah.
+
+[Angel Torres] 16:13:13
+Alright, let me click on fetch, because then fetch will then refresh everything that has been new
+
+[NOUSHIN HAQUE] 16:13:17
+Oh, okay, okay, okay. I think that's what I was…
+
+[Angel Torres] 16:13:19
+And then, yep, now… now I see it. Now I see it. Now I see the add data cleaning. So you have to click fetch if you have to bring something new. Okay, so now that it's been fetched, I'm not going to go into the add
+
+[NOUSHIN HAQUE] 16:13:21
+Okay.
+
+[NOUSHIN HAQUE] 16:13:30
+Got you.
+
+[Angel Torres] 16:13:32
+data clean just yet, because if you were to compare the two, like, let's say if I go into ad data cleaning
+
+[NOUSHIN HAQUE] 16:13:33
+Yeah, mhm.
+
+[NOUSHIN HAQUE] 16:13:38
+Mm-hmm.
+
+[Angel Torres] 16:13:39
+Your local changes would be overrun by a checkout. Okay, I'm not gonna… Let me cancel that because I do not want to move
+
+[NOUSHIN HAQUE] 16:13:42
+Right.
+
+[NOUSHIN HAQUE] 16:13:44
+like, over… yeah, yeah, yeah.
+
+[Angel Torres] 16:13:46
+My ability is. So it's good that it does that, that's good. I'm gonna go back to the EDA for housing complaints, because they do have extra stuff. I mean, you'll see I have a whole bunch of files that I didn't put in yet, because I didn't want to, again, misbalance the commit and stuff.
+
+[NOUSHIN HAQUE] 16:13:49
+Yeah.
+
+[NOUSHIN HAQUE] 16:13:52
+Okay.
+
+[NOUSHIN HAQUE] 16:13:56
+Mm.
+
+[NOUSHIN HAQUE] 16:13:58
+No, no, no, it's not… I feel like it's good that you still do it for examples right now.
+
+[Angel Torres] 16:14:00
+But
+
+[Angel Torres] 16:14:04
+Okay, so the first thing, let's choose the simple or simple stuff to put in right now. I did update the requirements. So this is really like the best thing because I know for
+
+[NOUSHIN HAQUE] 16:14:09
+Yeah.
+
+[NOUSHIN HAQUE] 16:14:13
+Okay.
+
+[Angel Torres] 16:14:16
+The models that you and Ayeda had made, I needed these specific patches to put in. I'll re-update whatever version of packages you guys are using, because I don't know which version that you guys are using
+
+[NOUSHIN HAQUE] 16:14:19
+Yeah.
+
+[NOUSHIN HAQUE] 16:14:27
+Mm-hmm.
+
+[Angel Torres] 16:14:27
+That's… that's… that's a quick, easy fix for me. This
+
+[NOUSHIN HAQUE] 16:14:29
+Mm-hmm.
+
+[Angel Torres] 16:14:32
+Previous, I shouldn't say previous. These are new
+
+[Angel Torres] 16:14:36
+Well, I guess, I mean, they're not new, but these are relative to the repository, they're new files to be added. I originally put them as, you know, threes or 0.4s or 0.5. But given if I go back to the actually I don't have to do that because I can just
+
+[NOUSHIN HAQUE] 16:14:47
+Mm-hmm.
+
+[Angel Torres] 16:14:53
+It's in here on the README
+
+[Angel Torres] 16:14:55
+over here we have it as 0. And I think 1 just applies to
+
+[Angel Torres] 16:15:01
+whatever the person is making. So then, what I think I'll do is… because these are specifically for EDAs, these are also technically EDAs as well. So I'll keep it as 0.3, 0.4, because it's in the EDA category
+
+[NOUSHIN HAQUE] 16:15:01
+like, the first file, yeah.
+
+[NOUSHIN HAQUE] 16:15:08
+Okay.
+
+[NOUSHIN HAQUE] 16:15:10
+Yeah.
+
+[NOUSHIN HAQUE] 16:15:14
+Mm-hmm.
+
+[Angel Torres] 16:15:16
+Your guys'… I think it'll probably be in either… I guess, since you guys are working with
+
+[Angel Torres] 16:15:20
+Whoever did… like, I know you guys both did baselines, so it'll be 1.
+
+[Angel Torres] 16:15:25
+1.1
+
+[Angel Torres] 16:15:26
+You know, 1.2, and then for your models, you're gonna call it 2.1, 2.2 for however… however many Jupyter notebooks you have for that
+
+[NOUSHIN HAQUE] 16:15:27
+Mm-hmm.
+
+[NOUSHIN HAQUE] 16:15:34
+like, models we do. Got you.
+
+[Angel Torres] 16:15:36
+Exactly. So, I'm assuming then, since there's no other EDAs, I mean, if you guys have other EDAs, that's fine. I'm just going to leave it at 0.3, 0.4 because I'm going to commit these right now. If you guys have other EDA specifically for either the building violations or just the LL 4 8
+
+[NOUSHIN HAQUE] 16:15:36
+Okay.
+
+[NOUSHIN HAQUE] 16:15:42
+Mm-hmm.
+
+[NOUSHIN HAQUE] 16:15:45
+Right. Okay.
+
+[NOUSHIN HAQUE] 16:15:53
+Yeah.
+
+[Angel Torres] 16:15:54
+then just continue to 0.7 and, you know, so forth.
+
+[NOUSHIN HAQUE] 16:15:56
+Got you. So the zeros are for the, uh, the cleaning, and then the models would be, like, 1 point something.
+
+[NOUSHIN HAQUE] 16:16:01
+And then your… mhm.
+
+[Angel Torres] 16:16:03
+So
+
+[Angel Torres] 16:16:04
+In the README, 0 is for EDA, 1 is for baseline, two is for model comparison, and then three is for evaluation.
+
+[NOUSHIN HAQUE] 16:16:06
+Yeah.
+
+[NOUSHIN HAQUE] 16:16:09
+Okay. Okay, got you.
+
+[Angel Torres] 16:16:12
+It's still, like, that hasn't changed the README in the front. I am gonna have to add a snippet, because then I'm gonna have to
+
+[Angel Torres] 16:16:17
+I'm gonna have to really look over
+
+[Angel Torres] 16:16:20
+What stuff has been imported? Because when I looked in the when I looked at the pull request that you put in yesterday, I looked at that file and I didn't see
+
+[NOUSHIN HAQUE] 16:16:26
+Yeah. Mm-hmm.
+
+[Angel Torres] 16:16:31
+Or, like, I didn't see where you were importing the LL48 from. Let me, let me check.
+
+[NOUSHIN HAQUE] 16:16:36
+Right. Yeah, no, see, I'm not sure what exactly went through, because for me, in my Git log, it said, like, okay, I'm uploading the… my clean file that I told you that I'm renaming.
+
+[NOUSHIN HAQUE] 16:16:45
+Um…
+
+[Angel Torres] 16:16:47
+Check the file now, okay, so
+
+[NOUSHIN HAQUE] 16:16:48
+Yeah, yeah, yeah, that's the one.
+
+[Angel Torres] 16:16:51
+Let me put this away… this is… hold on, let me move… let me move myself. This is not code
+
+[NOUSHIN HAQUE] 16:16:55
+Oh, I also turned off the enable thing. I don't know why, I think for this account, I never disabled it. It was for my other…
+
+[Angel Torres] 16:17:01
+That's okay, that's okay. Yeah, yeah, yeah, there's no problem. I'm just gonna see… not code, I don't want code. I want… there's a way to see… Here we go, view the file, that's what I want.
+
+[NOUSHIN HAQUE] 16:17:02
+Yeah.
+
+[NOUSHIN HAQUE] 16:17:04
+Okay.
+
+[NOUSHIN HAQUE] 16:17:09
+SV file. Okay, okay, perfect.
+
+[Angel Torres] 16:17:10
+Yeah, yeah.
+
+[NOUSHIN HAQUE] 16:17:11
+Yeah, this is, like, the simpler version, because Aida gave me, like, uh… what's it called, like, the AI kind of one, and it's, like, too much AI. So, like, let me actually go through it, and then we'll use that.
+
+[Angel Torres] 16:17:14
+Yeah, yeah.
+
+[Angel Torres] 16:17:21
+Okay, yeah. So this is the one I'm talking about. It's just a script on itself for cleaning, which is fine. The thing is that we wouldn't put it in this folder because it's just the purpose of this is just one script. The only thing is, oh yeah, see right here, we have user slash nutrient downloads LL48. You can't have
+
+[NOUSHIN HAQUE] 16:17:27
+Yeah, yeah, yeah, yeah.
+
+[NOUSHIN HAQUE] 16:17:31
+I see what you mean.
+
+[NOUSHIN HAQUE] 16:17:35
+Yeah.
+
+[NOUSHIN HAQUE] 16:17:38
+Yeah.
+
+[Angel Torres] 16:17:39
+Like, we can't have that in the future. Still, you can put it in. In fact, put it in because then it'll show like progress and saying, okay.
+
+[NOUSHIN HAQUE] 16:17:41
+Okay.
+
+[NOUSHIN HAQUE] 16:17:45
+like, a commit, yeah.
+
+[Angel Torres] 16:17:47
+Yeah, exactly. Because then
+
+[NOUSHIN HAQUE] 16:17:47
+And I could update with the actual relative path, right? Like, for everyone?
+
+[Angel Torres] 16:17:50
+Yeah, we need the relative path. I've changed
+
+[NOUSHIN HAQUE] 16:17:52
+Okay.
+
+[Angel Torres] 16:17:54
+Your original, both you and Aeda, so change yours relative imports such that, you know, a person doesn't have to be on your, like, user machine because then otherwise
+
+[NOUSHIN HAQUE] 16:18:00
+Okay.
+
+[NOUSHIN HAQUE] 16:18:04
+Right, on my engine, yeah.
+
+[Angel Torres] 16:18:06
+Yeah, otherwise it's not gonna work for, like, anyone else. Once that's done, I'm gonna have to make sure that everyone is using the same, like, name for, like, importing the datasets, because
+
+[Angel Torres] 16:18:19
+I'm not sure if you guys are using slightly different names whenever you call, like, what is it? It's
+
+[NOUSHIN HAQUE] 16:18:24
+like that data set?
+
+[Angel Torres] 16:18:26
+Yeah, like, if you're calling everything capital L L 84, I've seen on Ayeda she used lowercase l's. So it is going to be a little bit of a little nuisance going on
+
+[NOUSHIN HAQUE] 16:18:27
+Yeah.
+
+[NOUSHIN HAQUE] 16:18:30
+Yeah.
+
+[NOUSHIN HAQUE] 16:18:32
+Interesting, okay, okay.
+
+[NOUSHIN HAQUE] 16:18:37
+Mm-hmm.
+
+[Angel Torres] 16:18:40
+I'm gonna say refer to
+
+[Angel Torres] 16:18:44
+I'll write something down so that way you guys can refer to it. If you guys just look at the what's currently in
+
+[Angel Torres] 16:18:51
+The EDA
+
+[NOUSHIN HAQUE] 16:18:51
+Yeah.
+
+[Angel Torres] 16:18:53
+In this branch, you can see what is the naming convention I put for importing the LL48. I also have it in
+
+[NOUSHIN HAQUE] 16:18:58
+Okay.
+
+[Angel Torres] 16:19:02
+Where is it? If you go to data and then you go to the readme.
+
+[NOUSHIN HAQUE] 16:19:05
+Mm-hmm.
+
+[Angel Torres] 16:19:07
+I've also updated this as well on what to call stuff. This is wait, did I put for the LL4A? This is just for
+
+[NOUSHIN HAQUE] 16:19:09
+Mm-hmm.
+
+[NOUSHIN HAQUE] 16:19:16
+Is that just a README? Yeah.
+
+[Angel Torres] 16:19:16
+See, this is different. Yeah. So this one's just for the building structure and energy use. So these have nothing to do with
+
+[NOUSHIN HAQUE] 16:19:23
+Okay.
+
+[NOUSHIN HAQUE] 16:19:26
+Like, the naming conventions.
+
+[Angel Torres] 16:19:26
+The
+
+[Angel Torres] 16:19:28
+Yeah, because these don't have LL4A. I can change it to be LL4A. When AIDA gets here, actually, let me see, did I add it? I don't know. Let me see
+
+[NOUSHIN HAQUE] 16:19:33
+Um, yeah.
+
+[NOUSHIN HAQUE] 16:19:36
+I'm not sure, but I was gonna say, just in case this is, like, more work, like, if it's just already set in our previous EDAs, I can just follow.
+
+[NOUSHIN HAQUE] 16:19:44
+The naming convention from there. Um…
+
+[NOUSHIN HAQUE] 16:19:48
+And what's it called?
+
+[Angel Torres] 16:19:49
+Yeah, if you can, because, I mean, you can call it a different name. Yeah, you can call it building structure engineers. You can call it LL 48, LF4 is probably smaller because it'll be less the type.
+
+[NOUSHIN HAQUE] 16:19:51
+Yeah, I think it's just easiest.
+
+[NOUSHIN HAQUE] 16:19:53
+Yeah.
+
+[NOUSHIN HAQUE] 16:19:58
+Yeah, Obi-Life is tight.
+
+[Angel Torres] 16:19:58
+But honestly, as long as it's, like, consistent, that's all we need to worry about. Okay, so we got that.
+
+[NOUSHIN HAQUE] 16:20:03
+Yeah, okay. So I'll follow the EDAs that you updated with the… what's it called, the naming convention, but do I take the relative path from there as well?
+
+[Angel Torres] 16:20:11
+Yeah, so if you look, let's go to yours, for example. So if we go to yours, this is the one that's, let me check. I can actually check in the get history. Let me go to
+
+[NOUSHIN HAQUE] 16:20:13
+Okay.
+
+[NOUSHIN HAQUE] 16:20:14
+Okay.
+
+[Angel Torres] 16:20:23
+This one, this one
+
+[Angel Torres] 16:20:25
+Yeah, yeah, yeah, because I put change the name file, change the file path, so that way to be relative instead of absolute, and updated the README to clarify that the file being downloaded is a raw CSV file
+
+[NOUSHIN HAQUE] 16:20:26
+Okay.
+
+[Angel Torres] 16:20:37
+Yeah, I did change it. So you see how you used to have it used to be users like your name, downloads, blah, blah, blah. I changed this to now it's going to be os.path join and then it's going to be called this thing. However
+
+[NOUSHIN HAQUE] 16:20:43
+Yeah. Mm-hmm.
+
+[NOUSHIN HAQUE] 16:20:49
+Right.
+
+[Angel Torres] 16:20:53
+There is an important thing to note
+
+[NOUSHIN HAQUE] 16:20:55
+Mm-hmm.
+
+[Angel Torres] 16:20:56
+This, like, this name specifically over here, like the 22416, this is not the best, I will admit, right now, because I've noticed when I was running through different experiments of the validation
+
+[NOUSHIN HAQUE] 16:21:04
+Okay.
+
+[Angel Torres] 16:21:11
+I noticed that every time I would download the file, it would be different names. So, and that's because sometimes the or like a lot of times whenever the data set gets updated on NYC open data, it changes the file name, which then
+
+[NOUSHIN HAQUE] 16:21:15
+Mm-hmm. Interesting.
+
+[NOUSHIN HAQUE] 16:21:23
+Right.
+
+[Angel Torres] 16:21:26
+This path no longer works, because it's not the exact name. So, what we'll do is
+
+[NOUSHIN HAQUE] 16:21:28
+Right.
+
+[Angel Torres] 16:21:32
+Actually, let me go to this. I'm gonna make a note of this, because then I'll have to update the README even further. We'll say
+
+[NOUSHIN HAQUE] 16:21:38
+Mm-hmm.
+
+[Angel Torres] 16:21:41
+Use this to rename… okay, so either… I mean, we're going to tell the user, because I have it over here, either tell them to call it building structure and energy use.csv, so that way it's just that… it's just that name
+
+[NOUSHIN HAQUE] 16:21:51
+Okay.
+
+[NOUSHIN HAQUE] 16:21:54
+Okay.
+
+[Angel Torres] 16:21:55
+We can change it to LL4A if you want. I mean, I don't mind doing that because
+
+[NOUSHIN HAQUE] 16:21:57
+But this is the consistent way, right?
+
+[Angel Torres] 16:22:00
+Yeah, yeah, yeah, no, yeah, so again, the purpose of this is so that way if the user downloads, like they go to the NYC open website, like for example, if I go over here, I follow the link. Yeah, let me open it, right? They can go to this website
+
+[NOUSHIN HAQUE] 16:22:01
+Okay.
+
+[NOUSHIN HAQUE] 16:22:06
+Right.
+
+[NOUSHIN HAQUE] 16:22:12
+Mm-hmm.
+
+[Angel Torres] 16:22:15
+And then… right, and then they download from the LL4A… let me look at this, was updated, April 21st, or whatever, and then if I try to, you know, export it, right, I download it
+
+[NOUSHIN HAQUE] 16:22:18
+Mm-hmm.
+
+[NOUSHIN HAQUE] 16:22:21
+Mm-hmm.
+
+[Angel Torres] 16:22:25
+Actually, there's more instructions I actually wrote in. I think it said
+
+[Angel Torres] 16:22:29
+What did I say? For the building for the building structure energy, we may know changes in the user can download it as it is from the website. Okay, so there's no changes, but
+
+[Angel Torres] 16:22:39
+you… I told them that they have to rename the file to something else, because anytime you download the name
+
+[NOUSHIN HAQUE] 16:22:41
+Okay.
+
+[Angel Torres] 16:22:44
+It's gonna be some different thing. It's gonna mess up with the script. So
+
+[NOUSHIN HAQUE] 16:22:45
+Yeah, right.
+
+[Angel Torres] 16:22:48
+Either we could see it, we can leave it as building structure energy use, or we can write it as LL48. If we do it as LL48, I'm then gonna go to each yours
+
+[NOUSHIN HAQUE] 16:22:58
+Mm-hmm.
+
+[Angel Torres] 16:22:59
+And
+
+[Angel Torres] 16:23:05
+Mine, so that way, which I'm gonna call it
+
+[NOUSHIN HAQUE] 16:23:10
+Like, it just stays consistent.
+
+[Angel Torres] 16:23:11
+So that it's using the same consistent. And that was actually a really quick fix, because in Visual Studio Code, you could do a control f and then you can put for all that earning this. Like if I go to control F,
+
+[NOUSHIN HAQUE] 16:23:13
+Yeah.
+
+[NOUSHIN HAQUE] 16:23:21
+Mm-hmm.
+
+[Angel Torres] 16:23:22
+And then I find all… let's say I'll call it building
+
+[Angel Torres] 16:23:26
+Structure… right, right? You see, like, multiple, I can actually make… where is it
+
+[NOUSHIN HAQUE] 16:23:26
+No, very, right, you're just finding everywhere it is.
+
+[NOUSHIN HAQUE] 16:23:29
+Yeah, you could replace it?
+
+[Angel Torres] 16:23:32
+Yeah, there's a way to do this. Yeah, you can replace it with that thing, right? So I don't have to, you know… it's not that big of a deal, I just want to make sure that we're gonna call it that thing. So…
+
+[NOUSHIN HAQUE] 16:23:34
+Nice. Okay.
+
+[NOUSHIN HAQUE] 16:23:38
+Right.
+
+[NOUSHIN HAQUE] 16:23:40
+Yeah, no, thank you, because I was going to ask you, like, I don't know if you want to keep it this, like, this title, or do you want to keep it to LO84? Because LO84 is shorter, but I don't think it matters.
+
+[Angel Torres] 16:23:46
+No, it's I mean, it's fine. It's
+
+[Angel Torres] 16:23:49
+It is
+
+[Angel Torres] 16:23:50
+Yeah, it doesn't matter. The thing is that it just needs to be a consistent name.
+
+[NOUSHIN HAQUE] 16:23:51
+Yeah.
+
+[NOUSHIN HAQUE] 16:23:53
+Okay.
+
+[Angel Torres] 16:23:55
+For the future ones that you want to put in, have you been using LL4A, or have you still been using downloads?
+
+[NOUSHIN HAQUE] 16:24:00
+Yeah, I have been using LL84, so, like, you see my downloads, Notion, whatever? Like, it's LL84, like, it's all using that.
+
+[Angel Torres] 16:24:07
+Okay, okay, let me, okay, I'll go to the read, not this, this is raw. Let me go to the readme and then for the instructions for the renaming file
+
+[NOUSHIN HAQUE] 16:24:08
+That's the same.
+
+[NOUSHIN HAQUE] 16:24:15
+Mm-hmm.
+
+[Angel Torres] 16:24:20
+And then this will be new, and I'm going to put
+
+[NOUSHIN HAQUE] 16:24:21
+Mm-hmm.
+
+[Angel Torres] 16:24:24
+Star, I will say we shall
+
+[Angel Torres] 16:24:29
+The renaming
+
+[Angel Torres] 16:24:32
+The building
+
+[NOUSHIN HAQUE] 16:24:34
+Mm-hmm.
+
+[Angel Torres] 16:24:35
+Structure action
+
+[NOUSHIN HAQUE] 16:24:35
+And I'll just make sure with mine…
+
+[NOUSHIN HAQUE] 16:24:38
+Yeah, it's all LO84.
+
+[Angel Torres] 16:24:41
+Okay, to lowercase, LL48
+
+[NOUSHIN HAQUE] 16:24:45
+Oh, I have all capital, but I can just change it to lowercase. Yeah, yeah, okay.
+
+[Angel Torres] 16:24:46
+Okay, that's fine.
+
+[Angel Torres] 16:24:49
+Again, it's… it just needs to be consistent, so I'll… I'll do uppercase LL 84 dot CSV. Is that the name that
+
+[NOUSHIN HAQUE] 16:24:51
+Yeah,
+
+[NOUSHIN HAQUE] 16:24:54
+Okay.
+
+[Angel Torres] 16:24:58
+Okay, we'll go with that. So capital L L 84.csv. And then let me make a note in here.
+
+[NOUSHIN HAQUE] 16:24:59
+Yeah.
+
+[NOUSHIN HAQUE] 16:25:04
+Yeah.
+
+[Angel Torres] 16:25:06
+Things to go over, let me put things to… nope, not this one.
+
+[NOUSHIN HAQUE] 16:25:08
+I feel like that's just the easiest way, so we can all just, like, just change everything that we have.
+
+[Angel Torres] 16:25:13
+But things to do, so I'm going to put rename all relative path for
+
+[Angel Torres] 16:25:20
+the building and energy
+
+[Angel Torres] 16:25:24
+And if you use data sets
+
+[Angel Torres] 16:25:28
+Data set to LL48.cs
+
+[NOUSHIN HAQUE] 16:25:29
+There's also this issue, like, you know, when you first originally download it, and you're renaming that?
+
+[NOUSHIN HAQUE] 16:25:34
+But, like, we also have to go… like, we have to make another version where that's the clean script, right? So, do we also rename that with LL84?
+
+[Angel Torres] 16:25:45
+Sorry, say that again
+
+[NOUSHIN HAQUE] 16:25:46
+Like, you know when you originally download the, like, just the regular version from the website, right? Like, that's the standard?
+
+[NOUSHIN HAQUE] 16:25:51
+And then we renamed that to LL84, okay? So that's, like, the first steps.
+
+[Angel Torres] 16:25:51
+Yes.
+
+[NOUSHIN HAQUE] 16:25:56
+But, you know what I'm saying, right?
+
+[Angel Torres] 16:25:56
+Oh, okay, yeah, okay, I see what you mean. I see what you mean. Okay, then we just need to… let's just put some like naming conventions down because I have my own naming conventions for the validation sets. I'm not too worried about that because
+
+[NOUSHIN HAQUE] 16:26:04
+Yeah.
+
+[Angel Torres] 16:26:08
+Like, since I'm the only person working with that, everything I do is gonna be consistent, because I've already been doing that. So, like, if you go… like, if I go to even more violations, right, I have it where the originals are called
+
+[NOUSHIN HAQUE] 16:26:10
+Yeah.
+
+[NOUSHIN HAQUE] 16:26:13
+Okay.
+
+[Angel Torres] 16:26:22
+violations, details with, with VIN, for example.
+
+[NOUSHIN HAQUE] 16:26:26
+Gotcha.
+
+[Angel Torres] 16:26:26
+And then after that, I have one that's called original plus heat trap that shows the original is one and then the labeled. And then I have here a validation data set, and that's just
+
+[NOUSHIN HAQUE] 16:26:30
+Mm-hmm.
+
+[Angel Torres] 16:26:36
+That's it, that's just the name for the validation set. So then that way when I take it and I put it into your model, so that way you can actually test how accurate it is, you just import validation data set
+
+[Angel Torres] 16:26:48
+So, what we'll do then is let's write a… let's write a couple of names, then we'll have it for this. So, we'll put for original
+
+[NOUSHIN HAQUE] 16:26:49
+Okay.
+
+[NOUSHIN HAQUE] 16:26:51
+Yeah.
+
+[NOUSHIN HAQUE] 16:26:56
+Yeah, they're just the original, and then there's that clean one that we use for all our models.
+
+[Angel Torres] 16:27:00
+Okay, so original raw data will be called
+
+[Angel Torres] 16:27:06
+LL48.csv. And then
+
+[NOUSHIN HAQUE] 16:27:07
+Yeah, just make sure to write LO84.
+
+[NOUSHIN HAQUE] 16:27:10
+the… it just switched.
+
+[NOUSHIN HAQUE] 16:27:12
+Yeah, yeah. No, no, no worries. They're both safe.
+
+[Angel Torres] 16:27:12
+Oh, oh, sorry, sorry, sorry, 484. Okay, now
+
+[Angel Torres] 16:27:17
+Okay
+
+[Angel Torres] 16:27:19
+How much
+
+[Angel Torres] 16:27:20
+How much has changed… okay, okay, so you took the raw data. Then do you have it as like one script going through in your models? And then is outputted as, okay, then here are the CSVs or like, here are the bins and we just need to check it out
+
+[NOUSHIN HAQUE] 16:27:23
+Mm-hmm.
+
+[NOUSHIN HAQUE] 16:27:36
+Yeah, so…
+
+[NOUSHIN HAQUE] 16:27:38
+what's it called? Like, the… those… the thought that I was attempting to, like, pull request and push to main, right? That one was called, um, LLA4Clean 1, but then I renamed it with your conventions, uh, just Data Cleaning. Like, that whole long name.
+
+[Angel Torres] 16:27:54
+Okay, let me go check what that file looks like
+
+[NOUSHIN HAQUE] 16:27:55
+So let me go… yeah, yeah.
+
+[NOUSHIN HAQUE] 16:27:58
+I'm gonna just go back to the title that you…
+
+[Angel Torres] 16:27:58
+Okay, so
+
+[NOUSHIN HAQUE] 16:28:01
+the convention that you gave.
+
+[Angel Torres] 16:28:04
+Is there a renaming, renaming, renaming, renaming, blah, blah blah, renaming
+
+[NOUSHIN HAQUE] 16:28:11
+Oh, I even put 48.
+
+[Angel Torres] 16:28:12
+Okay, LO… LL for
+
+[NOUSHIN HAQUE] 16:28:16
+Okay, good, 8-4.
+
+[Angel Torres] 16:28:20
+1.csv. Okay, then. So
+
+[NOUSHIN HAQUE] 16:28:21
+Yeah. That was the one that I saved, and then I renamed it, um, which we can obviously update in the final…
+
+[Angel Torres] 16:28:28
+Yeah, that's pretty easy. So should I just call it LL48 underscore raw?
+
+[NOUSHIN HAQUE] 16:28:29
+Yeah.
+
+[Angel Torres] 16:28:34
+And then, do you want… well, actually, let's go with this. Is… which LL 84 are both you and Aida using for your models?
+
+[NOUSHIN HAQUE] 16:28:44
+Uh, that same one, the LL84RAW is, like, the original, and then she used the clean.
+
+[NOUSHIN HAQUE] 16:28:49
+Um, I just needed to clean one using the same dataset, but I just actually, like, took out the AI parts.
+
+[NOUSHIN HAQUE] 16:28:55
+And made a more, like, human-readable. So, yeah.
+
+[Angel Torres] 16:28:58
+Okay, okay then. So for your models, because I just want to make sure that because I want to make sure that what I want for the user for when you checks it, you know, whatever
+
+[NOUSHIN HAQUE] 16:29:09
+Yeah, yeah, he honestly…
+
+[Angel Torres] 16:29:12
+He
+
+[Angel Torres] 16:29:13
+Alright, I just want to make sure he's going to take, we're going to rename it LL84.raw.csv. That will be the name for as soon as so whatever file name the person downloads from the website, we're going to call it LL 84
+
+[NOUSHIN HAQUE] 16:29:23
+is downloaded. Yeah.
+
+[NOUSHIN HAQUE] 16:29:27
+Just put the underscores, yeah.
+
+[Angel Torres] 16:29:28
+underscore
+
+[NOUSHIN HAQUE] 16:29:30
+Yeah.
+
+[Angel Torres] 16:29:30
+raw… like that. Okay, and then
+
+[Angel Torres] 16:29:34
+For the models
+
+[Angel Torres] 16:29:36
+I'm gonna say, okay, how about this? Since Aida's currently like not here like as of like this moment, what we'll do is we'll just put for
+
+[NOUSHIN HAQUE] 16:29:37
+Mm-hmm.
+
+[NOUSHIN HAQUE] 16:29:41
+Yeah.
+
+[Angel Torres] 16:29:44
+For notebooks, and also I'm going to fit for notebooks
+
+[NOUSHIN HAQUE] 16:29:48
+Okay.
+
+[Angel Torres] 16:29:50
+That are run
+
+[Angel Torres] 16:29:54
+With… or actually, no, for notebooks made by… okay, for notebooks made by Nushin
+
+[NOUSHIN HAQUE] 16:29:58
+Okay.
+
+[Angel Torres] 16:30:01
+Renamed
+
+[Angel Torres] 16:30:02
+Or… I shouldn't say rename. Is this the first thing that the user does before they run the models?
+
+[NOUSHIN HAQUE] 16:30:07
+Yeah.
+
+[Angel Torres] 16:30:07
+Okay, okay, okay, for notebooks made by Newton before
+
+[Angel Torres] 16:30:13
+Before running
+
+[NOUSHIN HAQUE] 16:30:14
+any models. Yeah.
+
+[Angel Torres] 16:30:16
+Her models are running. Okay, we're running any models
+
+[NOUSHIN HAQUE] 16:30:20
+Mm-hmm.
+
+[Angel Torres] 16:30:22
+Made by her rename
+
+[Angel Torres] 16:30:25
+Actually.
+
+[Angel Torres] 16:30:27
+President Balt needs to rename it because
+
+[NOUSHIN HAQUE] 16:30:28
+Yeah, they don't need to rename it. Like, when they're actually, like, cleaning, yeah.
+
+[Angel Torres] 16:30:31
+Because it'll be
+
+[Angel Torres] 16:30:33
+They'll be clean there
+
+[NOUSHIN HAQUE] 16:30:34
+Yeah, exactly.
+
+[Angel Torres] 16:30:34
+I should say, does it save to that folder? Because it's one thing, okay, it's one thing is to make the data frame. The other thing is to save the disk. That's what I'm saying. Do they know like, is it is it going to save to the relative
+
+[NOUSHIN HAQUE] 16:30:41
+Yeah, because we make the CSV, exactly.
+
+[NOUSHIN HAQUE] 16:30:49
+Um, you see that main function here? Like, when we do that, like, we are creating, like, a whole new CSV from there, with that name.
+
+[Angel Torres] 16:30:49
+Like, what I'm trying to get at it is
+
+[NOUSHIN HAQUE] 16:30:59
+In my path.
+
+[Angel Torres] 16:31:00
+No, no, no, but I'm
+
+[Angel Torres] 16:31:02
+Yeah, but I'm pretty sure is this saving? I'm pretty sure this is saving through their downloads though
+
+[NOUSHIN HAQUE] 16:31:06
+Oh, yeah, yeah, yeah, look to my downloads, like, wherever that… I saved that downloads folder. Yeah.
+
+[Angel Torres] 16:31:09
+Oh, okay then. Okay then.
+
+[NOUSHIN HAQUE] 16:31:10
+Like, wherever that location I put it in, like, I can change it to whatever location, but it's just creating that CSV with that new title.
+
+[Angel Torres] 16:31:14
+Okay, then.
+
+[Angel Torres] 16:31:16
+Okay, then.
+
+[Angel Torres] 16:31:17
+Okay, if that's the case, make it so that way, instead of… okay, you know how if I go to even more… sorry, let me go up to front so I can show you what I'm talking about. Instead of having it where it's… you know where you see here path
+
+[NOUSHIN HAQUE] 16:31:21
+Thank you.
+
+[NOUSHIN HAQUE] 16:31:25
+Mm-hmm. Yeah.
+
+[Angel Torres] 16:31:31
+Slash slash slash, like, whatever that is, processed, right? So, save it instead of to their downloads, save it to the relative
+
+[NOUSHIN HAQUE] 16:31:32
+Yeah.
+
+[NOUSHIN HAQUE] 16:31:34
+Yeah.
+
+[Angel Torres] 16:31:40
+data slash processed, right? Because then that way it's it'll be in their process. So that way they don't have to like move it into their downloads. I mean
+
+[NOUSHIN HAQUE] 16:31:44
+So,
+
+[NOUSHIN HAQUE] 16:31:46
+Right.
+
+[NOUSHIN HAQUE] 16:31:48
+Right, right.
+
+[Angel Torres] 16:31:50
+I mean, if you can't do it, that's fine. I can
+
+[NOUSHIN HAQUE] 16:31:51
+Mm-hmm.
+
+[Angel Torres] 16:31:53
+Try to do it on, like, my end. I mean, if it goes through downloads, I mean, that's more than enough. I think the naming convention is more important right now
+
+[NOUSHIN HAQUE] 16:31:58
+Yeah.
+
+[Angel Torres] 16:31:59
+The way I'm gonna be able to tell, like, when everyone's done with their commits is I'm gonna open a Google collab session, I'm going to clone the repository there, and then I'm just going to try to run everything. And then anything I can't run
+
+[NOUSHIN HAQUE] 16:32:07
+Mm-hmm.
+
+[NOUSHIN HAQUE] 16:32:10
+Ah, you're right.
+
+[Angel Torres] 16:32:11
+Then I'll be able to tell, okay, then we need to, like, this needs to be, like, you need to change this pathing, you need to change this pathing. So, it's okay for right now, because, like, I think by Monday night I'll
+
+[NOUSHIN HAQUE] 16:32:16
+Right, okay.
+
+[Angel Torres] 16:32:23
+Like, hopefully everything will be committed by you guys. And then I'll run it through there, and then I'll do a quick little text like, hey, this thing isn't working. Like, could you either send it up or like, I'll try to like move it, but you know either do like a quick Zoom or like FaceTime or something like that. Okay.
+
+[NOUSHIN HAQUE] 16:32:24
+Mm-hmm. Mm-hmm.
+
+[NOUSHIN HAQUE] 16:32:35
+Yeah, right, no, I think you for that.
+
+[NOUSHIN HAQUE] 16:32:38
+But just in case, like, I'll try to fix that, like, update that, but it's just a relative path that's listed here, or, like, the one in the EDAs, or are they all the same?
+
+[Angel Torres] 16:32:38
+So I'll put that in the things to do
+
+[Angel Torres] 16:32:46
+So the way you go about it is for path, right? First you need to import for you from path lib import path
+
+[NOUSHIN HAQUE] 16:32:50
+Mm-hmm.
+
+[NOUSHIN HAQUE] 16:32:54
+Mm-hmm.
+
+[Angel Torres] 16:32:57
+I'm assuming it's similar for, like, Apple, but it should be the same convention, because how it goes is it goes because it should go by like slash dot dot dot slash because I know it works because
+
+[NOUSHIN HAQUE] 16:33:01
+I think it should be, yeah.
+
+[NOUSHIN HAQUE] 16:33:06
+Yeah.
+
+[Angel Torres] 16:33:11
+Actually, I wouldn't be able to know how it works as of right now, because you guys haven't run
+
+[NOUSHIN HAQUE] 16:33:13
+Mm-hmm.
+
+[Angel Torres] 16:33:15
+the 0.1 or the 0.2 yet. So, I guess at some point today or tomorrow, if you guys could run in the branch that's, like, currently in the EDA on, like, Google Collab, see if it runs on your Macs. If it runs there.
+
+[NOUSHIN HAQUE] 16:33:16
+Yeah.
+
+[NOUSHIN HAQUE] 16:33:25
+Yeah, Google for them.
+
+[Angel Torres] 16:33:29
+then that's it. We're gonna run with that. If it doesn't run with that, then let me know. And then we'll go from there. Okay, so we'll do that.
+
+[NOUSHIN HAQUE] 16:33:30
+Okay, mhm.
+
+[NOUSHIN HAQUE] 16:33:32
+Okay. Okay, cool. So, update the paths and update the convention name. So, it's LOA4, I'm gonna keep it with RAW.
+
+[Angel Torres] 16:33:39
+Let me see
+
+[NOUSHIN HAQUE] 16:33:40
+And then…
+
+[NOUSHIN HAQUE] 16:33:43
+Um… what's it called? Do I just keep it raw, or, like, do I rename it? Yeah.
+
+[Angel Torres] 16:33:50
+Okay, so
+
+[Angel Torres] 16:33:54
+For it to run on your machine, currently the CSV is going to be called LL 84
+
+[NOUSHIN HAQUE] 16:33:54
+No, thank you
+
+[Angel Torres] 16:34:01
+That's it. But in order to… since you're gonna rename the script, right, the script has the call to a CSV. Otherwise, it's gonna say this… otherwise it's gonna say the CSV doesn't exist.
+
+[NOUSHIN HAQUE] 16:34:02
+Okay.
+
+[NOUSHIN HAQUE] 16:34:04
+Yeah, the cleaning, like…
+
+[NOUSHIN HAQUE] 16:34:07
+Yeah.
+
+[NOUSHIN HAQUE] 16:34:10
+Right, right, right, exactly. Okay.
+
+[Angel Torres] 16:34:12
+Okay, so
+
+[Angel Torres] 16:34:13
+Call it that, and then, okay, for notebooks made by Notion before writing any models
+
+[NOUSHIN HAQUE] 16:34:15
+So, I'll just call the, like, after the cleaning strip, like, LO84.
+
+[Angel Torres] 16:34:20
+Yeah, LL 84
+
+[NOUSHIN HAQUE] 16:34:20
+Okay.
+
+[Angel Torres] 16:34:23
+Wait, sorry, say that sentence again
+
+[NOUSHIN HAQUE] 16:34:25
+the… after the cleaning, like, uh, what's it called? We download, right, the original, and then I take that original, import that, and make a cleaning script, make sure everything's clean and coated, whatever, and that will be renamed as LL84.
+
+[Angel Torres] 16:34:38
+Yeah, you can call it LAA4, right? Because the original one is supposed to be renamed LL84 underscore raw. So those are two distinct names. Okay, then rename
+
+[NOUSHIN HAQUE] 16:34:39
+Yeah.
+
+[NOUSHIN HAQUE] 16:34:43
+Yes.
+
+[NOUSHIN HAQUE] 16:34:45
+Yeah. Okay, that's good then.
+
+[Angel Torres] 16:34:48
+CSV
+
+[Angel Torres] 16:34:50
+Things to do, relative pathing. Okay, okay, so we did that. Since this is a free zoom, I only have until like 40 min, and we are at 29 min right now. So in the next 10 min I'm going to do the commit. We can do another like Zoom thing. If anything, I'm just going to copy the
+
+[NOUSHIN HAQUE] 16:34:53
+Mm-hmm.
+
+[NOUSHIN HAQUE] 16:34:58
+Oh, got you.
+
+[NOUSHIN HAQUE] 16:35:00
+Okay, okay, that's… yeah.
+
+[Angel Torres] 16:35:06
+The transcript there, which is good, because then I can
+
+[Angel Torres] 16:35:09
+have more transcripts to upload, which is nice.
+
+[NOUSHIN HAQUE] 16:35:10
+No, Fox is perfect, and you can send it over so I can follow those lines, like, as I commit more with the… right… right information. Okay.
+
+[Angel Torres] 16:35:14
+Oh, yeah, yeah, yeah, obviously.
+
+[Angel Torres] 16:35:16
+Let me then show an example of like what I mean. Okay, so right now, these are I actually made more stuff over here on the bottom of stuff I like made but didn't want to commit. But for right now, or because, you know, I didn't want to upset the bouncer like whatever
+
+[NOUSHIN HAQUE] 16:35:19
+Okay.
+
+[NOUSHIN HAQUE] 16:35:28
+Yeah, yeah, no worries, yeah, yeah, yeah.
+
+[Angel Torres] 16:35:30
+So, I'm not going to commit these things right now. I'm going to commit like the general EDAs, because I have these things relative, like, relatively named and stuff
+
+[NOUSHIN HAQUE] 16:35:32
+Yeah.
+
+[NOUSHIN HAQUE] 16:35:38
+Mm-hmm.
+
+[Angel Torres] 16:35:40
+We're gonna have to… I'm gonna… I'm going to redo them, because they're
+
+[NOUSHIN HAQUE] 16:35:43
+Okay.
+
+[Angel Torres] 16:35:45
+They're named different things, except for the violations and data sets. Those I gave clear, like, naming conventions. So, what you do is make sure you're in the branch. So, in the lower left-hand side, I
+
+[NOUSHIN HAQUE] 16:35:46
+Right.
+
+[NOUSHIN HAQUE] 16:35:50
+Mm-hmm.
+
+[NOUSHIN HAQUE] 16:35:54
+Okay, the EDUs.
+
+[Angel Torres] 16:35:55
+I got that, you know, I'm currently in the most updated branch, because if I were to go to
+
+[Angel Torres] 16:36:02
+The original… let me go to the one on top. If I go to let me go to code right main. This is just main. If I go to EDAs, there's two commits ahead of main. So that's why I know that this is the most recent one, or like, this is
+
+[NOUSHIN HAQUE] 16:36:05
+Right, okay.
+
+[NOUSHIN HAQUE] 16:36:09
+Mm-hmm.
+
+[NOUSHIN HAQUE] 16:36:13
+Mm.
+
+[NOUSHIN HAQUE] 16:36:16
+Interesting…
+
+[Angel Torres] 16:36:17
+This is the most up-to-date one. That's why I said, like, oh, like, make sure it's to like EDA. It's okay with a branch. That's why, like, when you were like, you're like, oh, I don't know if I did it. I was like, don't worry.
+
+[NOUSHIN HAQUE] 16:36:19
+I see.
+
+[NOUSHIN HAQUE] 16:36:23
+Yeah.
+
+[NOUSHIN HAQUE] 16:36:26
+Yeah, because I don't want to make, like, you know, random decisions, yeah.
+
+[Angel Torres] 16:36:29
+No, I understand. I understand. It's in a different branch, so it's okay. We can just deprecate that branch and then don't worry about it, like, don't worry about it. As long as you still have the file, that's what's important, like making a copy of it somewhere, and then just upload it to this branch. No biggie. Okay, so
+
+[NOUSHIN HAQUE] 16:36:33
+delete… yeah.
+
+[NOUSHIN HAQUE] 16:36:35
+Okay, perfect.
+
+[NOUSHIN HAQUE] 16:36:38
+Yeah. Yeah.
+
+[NOUSHIN HAQUE] 16:36:42
+Okay, okay, cool.
+
+[Angel Torres] 16:36:44
+From here, I'm going to go to the source control on the left-hand side. I'm going to click on that. Now, I'm going to then, you're going to put pluses on the ones that you want to put to the branch. Now, normally
+
+[NOUSHIN HAQUE] 16:36:46
+Okay. Mm-hmm.
+
+[NOUSHIN HAQUE] 16:36:54
+Okay.
+
+[Angel Torres] 16:36:56
+Right? You're gonna add to… usually it's all the changes. I obviously have other changes in here that I don't want to commit to the branch just yet. So, your meeting will end in 10 minutes, yeah, blah blah, blah, I know, I know, I know. Don't worry
+
+[NOUSHIN HAQUE] 16:37:02
+Right.
+
+[NOUSHIN HAQUE] 16:37:04
+Yeah, you just move those files in there. No, no, no, it's okay, right?
+
+[Angel Torres] 16:37:07
+Yeah, yeah, so all I gotta do, right, is you just click on the one, make sure, is this the one? Well, I put polars because you remember when we were doing like the cleaning stuff, it was taking forever, but then I realized, oh wait, Polars does it in parallel. So that I know I want to commit. So then I'm going to click stage change. So I'm going to call it there
+
+[NOUSHIN HAQUE] 16:37:07
+Yeah.
+
+[NOUSHIN HAQUE] 16:37:15
+Definitely.
+
+[NOUSHIN HAQUE] 16:37:17
+Mm-hmm.
+
+[NOUSHIN HAQUE] 16:37:21
+Okay.
+
+[Angel Torres] 16:37:23
+This one is README. I updated the README because I put additional… ever since I used the Polars
+
+[NOUSHIN HAQUE] 16:37:30
+Mm-hmm.
+
+[Angel Torres] 16:37:30
+package, I gave additional instructions to say, okay, you do this instead, do that instead, so I'm definitely going to want to add that.
+
+[NOUSHIN HAQUE] 16:37:35
+Mm-hmm.
+
+[Angel Torres] 16:37:35
+I'm also going to add my first, these EDAs for the combining the filters and the bin stuff
+
+[NOUSHIN HAQUE] 16:37:45
+Yeah.
+
+[Angel Torres] 16:37:46
+Because these were
+
+[Angel Torres] 16:37:51
+These are important to do. Let me see for yeah. I also made note to show, not this one, it was, was it the complaints? Where was it? It was
+
+[NOUSHIN HAQUE] 16:37:51
+Gotcha.
+
+[Angel Torres] 16:38:03
+Hold on, it was. Yeah, yeah, I made sure to like like cite that this was a cell generated by Data Wrangler because again, you can use AI. Just make sure you cite it like when they're technically, Data Wrangler isn't AI because it's an extension within Visual Studio Code, but I'm just putting it there just in case.
+
+[NOUSHIN HAQUE] 16:38:10
+Gotcha.
+
+[Angel Torres] 16:38:20
+Because he might say, well, yeah, because I mean, it's clean enough and but like it's an extension there. I might just make another commit that a lot of the EDAs were using Data Wrangler
+
+[NOUSHIN HAQUE] 16:38:20
+birds, like, the extension name.
+
+[NOUSHIN HAQUE] 16:38:27
+Right.
+
+[Angel Torres] 16:38:33
+Which, I mean, they have a lot of pre-made columns, but I mean, so that's what I'm saying. So I'm going to add these three
+
+[NOUSHIN HAQUE] 16:38:33
+They do, yeah.
+
+[NOUSHIN HAQUE] 16:38:36
+Okay, okay, cool.
+
+[Angel Torres] 16:38:40
+1, two
+
+[Angel Torres] 16:38:43
+3, and then… wait, did I want 0.6 the yes, I do want
+
+[NOUSHIN HAQUE] 16:38:47
+So they turn into a…
+
+[Angel Torres] 16:38:51
+Yeah, yeah. So A means these are added. So U stands for untracked. So these aren't being tracked in the Git right now. A means you're adding something. N means you're modifying something. You're modifying a file that already exists
+
+[NOUSHIN HAQUE] 16:38:51
+Interesting. Like, you added it.
+
+[NOUSHIN HAQUE] 16:38:53
+Yeah.
+
+[NOUSHIN HAQUE] 16:38:56
+Right.
+
+[NOUSHIN HAQUE] 16:39:00
+Mm-hmm. Mm-hmm.
+
+[NOUSHIN HAQUE] 16:39:02
+Gotcha. Okay!
+
+[Angel Torres] 16:39:04
+D stands for, I think D stands for delete, if I were to delete something. I'm not going to delete anything right now because there's nothing to be deleted right now. I don't need the virtual drive. That was because I was having problems with my Google, like, because I recently transitioned from
+
+[NOUSHIN HAQUE] 16:39:07
+Okay.
+
+[NOUSHIN HAQUE] 16:39:10
+Yeah, yeah, yeah.
+
+[NOUSHIN HAQUE] 16:39:12
+Mm-hmm.
+
+[Angel Torres] 16:39:20
+Everything being stored in my OneDrive to everything into my Google Drive, and I was making sure everything with my Git was working together. Now it is, so I'm not worried about that
+
+[NOUSHIN HAQUE] 16:39:22
+Mm-hmm.
+
+[NOUSHIN HAQUE] 16:39:27
+Doublesh.
+
+[Angel Torres] 16:39:28
+Let me see, stuff in me, don't want to commit, that's fine, I don't want to commit these. These are baseline traps. I don't want to put these in yet, because I want to… these… these were made when we were doing the… the baseline of the models at the time, so I'm not gonna worry about that, because these are all still EDAs. Now that you have everything in stage changes that you want to add
+
+[NOUSHIN HAQUE] 16:39:39
+Okay.
+
+[NOUSHIN HAQUE] 16:39:45
+Mm-hmm.
+
+[Angel Torres] 16:39:46
+Or, like, whatever, then you're gonna write what were the things you wanted to commit. So I'm going to write
+
+[Angel Torres] 16:39:51
+I have updated
+
+[NOUSHIN HAQUE] 16:39:52
+Mm-hmm.
+
+[Angel Torres] 16:39:54
+The readme.md file instructions
+
+[NOUSHIN HAQUE] 16:40:00
+So these are just any comments you want to add.
+
+[Angel Torres] 16:40:03
+For the users, yes. Try to make them, like, actually like in depth. You don't want to put something like, oh, like, just quick fix or something like that because in the PDF that in
+
+[NOUSHIN HAQUE] 16:40:04
+Okay.
+
+[NOUSHIN HAQUE] 16:40:08
+Ah, interesting.
+
+[NOUSHIN HAQUE] 16:40:09
+Gotcha.
+
+[Angel Torres] 16:40:13
+Because I read this, it's a pretty long thing that he put in
+
+[NOUSHIN HAQUE] 16:40:16
+that his proposal thing? Yeah, yeah, yeah, yeah, yeah.
+
+[Angel Torres] 16:40:18
+Yeah, yeah. Well, this is different from the proposal. This is new.
+
+[NOUSHIN HAQUE] 16:40:20
+Sorry, yeah, yay, like, it's the one you just sent recently, I have it open.
+
+[Angel Torres] 16:40:22
+This is… this is
+
+[Angel Torres] 16:40:25
+Yeah, yeah. This one, he said, where was it? It was just like, oh yeah, not update or fix. Like, it needs to be a descriptive message, so make sure it's like that
+
+[NOUSHIN HAQUE] 16:40:33
+Got you. Okay.
+
+[Angel Torres] 16:40:36
+Meaning, it has to be a nodules, not like a 2,000 line script. If you have a really, really long script that you want to have just for cleaning, you could probably put that in not this one. Where is
+
+[NOUSHIN HAQUE] 16:40:41
+Mm-hmm.
+
+[NOUSHIN HAQUE] 16:40:43
+Mm-hmm.
+
+[Angel Torres] 16:40:50
+You can probably put it in the script section because we have it in here. But
+
+[NOUSHIN HAQUE] 16:40:52
+Okay. Yeah.
+
+[NOUSHIN HAQUE] 16:40:56
+Like, the SRC part?
+
+[Angel Torres] 16:40:56
+I mean, you can get
+
+[Angel Torres] 16:40:58
+Yeah, yeah, that's for, like, scripts and stuff, where, like, if you have special stuff. Although, honestly, put it… put it for now, put it in the, experiments under notebooks, because they're still Jupyter notebooks for right now. Yeah, because
+
+[NOUSHIN HAQUE] 16:41:00
+Interesting.
+
+[NOUSHIN HAQUE] 16:41:03
+Mmm.
+
+[NOUSHIN HAQUE] 16:41:09
+Yeah, it's pretty short. Yeah, if it was long, I would have told you that, yeah.
+
+[Angel Torres] 16:41:14
+If it's just, like, one long Python thing, then put it in there. But make sure you break it up into sections saying this is for this, this is for this
+
+[NOUSHIN HAQUE] 16:41:21
+Yeah, that's what I did, yeah.
+
+[Angel Torres] 16:41:23
+Yeah, no, in the markdowns or like whatever, you know, splitting up in sections
+
+[NOUSHIN HAQUE] 16:41:25
+Yeah, I'm gonna add more. Yeah, yeah, yeah, exactly.
+
+[Angel Torres] 16:41:28
+Because that's what I… that's what I did for a lot of these. I said this cell was just like a column names. This one's to give instructions on how to import from the NYC open data set. Like, I made it so that way it's not just like one blog of like blah, you know, that sort of thing.
+
+[NOUSHIN HAQUE] 16:41:31
+Yeah.
+
+[NOUSHIN HAQUE] 16:41:35
+Gotcha.
+
+[NOUSHIN HAQUE] 16:41:37
+Got you, because he's gonna just see all code, right? Okay, that makes sense, yeah.
+
+[Angel Torres] 16:41:40
+Exactly.
+
+[Angel Torres] 16:41:42
+Okay, so I've uploaded… I have updated the readme. How much time? I still got time. Uploaded read me for the users, which
+
+[NOUSHIN HAQUE] 16:41:48
+Mm-hmm.
+
+[Angel Torres] 16:41:51
+Changes
+
+[Angel Torres] 16:41:53
+Which shows the chronological chronology
+
+[NOUSHIN HAQUE] 16:42:00
+Uh, G? Yeah.
+
+[Angel Torres] 16:42:02
+Cleaning the data, the data set and improving the efficiency
+
+[Angel Torres] 16:42:10
+of filtering
+
+[Angel Torres] 16:42:15
+Actually, I should have… I should also put
+
+[Angel Torres] 16:42:18
+I have
+
+[Angel Torres] 16:42:20
+Also included
+
+[Angel Torres] 16:42:22
+A new package
+
+[Angel Torres] 16:42:24
+called Polars to be added in the requirements
+
+[Angel Torres] 16:42:31
+Since that was filtering faster
+
+[Angel Torres] 16:42:36
+Then pandas
+
+[NOUSHIN HAQUE] 16:42:37
+Mm-hmm.
+
+[Angel Torres] 16:42:41
+other most of the EDA, almost I should say almost all the EDA
+
+[Angel Torres] 16:42:45
+All the EDAs
+
+[Angel Torres] 16:42:47
+We're done using the data wrangler
+
+[NOUSHIN HAQUE] 16:42:48
+Mm-hmm.
+
+[Angel Torres] 16:42:53
+Data Wrangler extension.
+
+[Angel Torres] 16:42:55
+in VS Code
+
+[Angel Torres] 16:42:59
+Which has
+
+[Angel Torres] 16:43:05
+pre-labeled? I don't want to say that has
+
+[NOUSHIN HAQUE] 16:43:08
+Like, you don't want to say it already has it done, right?
+
+[Angel Torres] 16:43:08
+What would I call that?
+
+[Angel Torres] 16:43:11
+Well, I mean, it's not that it's done, I know it's, like, preloaded, pre
+
+[NOUSHIN HAQUE] 16:43:13
+Yeah.
+
+[NOUSHIN HAQUE] 16:43:14
+Oh, pre-loaded! Yeah.
+
+[Angel Torres] 16:43:16
+Yeah, data, what does Data Wrangler do? It has like preloaded operations you can do.
+
+[NOUSHIN HAQUE] 16:43:21
+Yeah.
+
+[Angel Torres] 16:43:22
+Let me see, it provides
+
+[NOUSHIN HAQUE] 16:43:27
+I usually say, like, in-house, but I don't know what the technical term is.
+
+[Angel Torres] 16:43:27
+Since
+
+[Angel Torres] 16:43:29
+I'm sorry about that one
+
+[Angel Torres] 16:43:32
+Yeah, I want to actually use the right word. There are three ways. Okay, that's how you launch it depending on the file
+
+[NOUSHIN HAQUE] 16:43:33
+Yeah.
+
+[Angel Torres] 16:43:38
+apply certain filters and operations. Yeah, yeah, yeah, let's do that. Yeah, because it has pre
+
+[NOUSHIN HAQUE] 16:43:41
+Okay.
+
+[Angel Torres] 16:43:44
+It has… which has pre-made
+
+[NOUSHIN HAQUE] 16:43:45
+Mm-hmm, mm-hmm.
+
+[Angel Torres] 16:43:47
+operations and filters
+
+[Angel Torres] 16:43:49
+That can be applied to the
+
+[Angel Torres] 16:43:55
+to the data sets
+
+[Angel Torres] 16:43:58
+I have also
+
+[Angel Torres] 16:44:00
+added steps for the
+
+[Angel Torres] 16:44:05
+Tera or NYC for the filtering
+
+[Angel Torres] 16:44:09
+On the NYC
+
+[Angel Torres] 16:44:12
+Open data
+
+[Angel Torres] 16:44:14
+websites.
+
+[Angel Torres] 16:44:17
+For
+
+[Angel Torres] 16:44:18
+And I'll just leave it like that. That's good enough. Okay, so once you like everything that's under stage changes will be I'll put it there. So then I check like that's everything pretty good.
+
+[NOUSHIN HAQUE] 16:44:19
+Yeah, okay.
+
+[NOUSHIN HAQUE] 16:44:24
+Mm-hmm.
+
+[NOUSHIN HAQUE] 16:44:26
+Mm-hmm.
+
+[Angel Torres] 16:44:33
+Yeah, that's everything I want to put. All right, so then I'll commit
+
+[NOUSHIN HAQUE] 16:44:35
+Mm-hmm.
+
+[Angel Torres] 16:44:37
+The following changes
+
+[Angel Torres] 16:44:40
+But like that. If you proceed, which won't be included, if you proceed the following file has unsaved changes. Oh, wait, did I not
+
+[Angel Torres] 16:44:49
+Oh, wait, I did not. We shall be renaming. Yep, let me save this one
+
+[NOUSHIN HAQUE] 16:44:50
+Oh, this is the one you have to save it, right? Uh, got you.
+
+[Angel Torres] 16:44:55
+And then I will then
+
+[Angel Torres] 16:44:57
+What I'll do is then undo the unstaged README, because this is… yeah, this is README
+
+[NOUSHIN HAQUE] 16:45:01
+Right. Mm-hmm.
+
+[Angel Torres] 16:45:02
+I'm gonna take it out, and then I'll put it back in, just to be sure. Alright, that's good.
+
+[NOUSHIN HAQUE] 16:45:05
+Oh, okay, okay. So you saved it, and then you just re-added it back?
+
+[Angel Torres] 16:45:07
+And
+
+[Angel Torres] 16:45:08
+I did it just to be sure. It should automatically… it should do it automatically, but, I mean, if not, it's no big deal. I can… I can tell the line change if it's been committed or not, so let me go commit
+
+[NOUSHIN HAQUE] 16:45:10
+Yeah.
+
+[NOUSHIN HAQUE] 16:45:12
+It's okay, yeah, yeah.
+
+[NOUSHIN HAQUE] 16:45:16
+Gotcha.
+
+[Angel Torres] 16:45:19
+And then it has been committed.
+
+[NOUSHIN HAQUE] 16:45:21
+Very nice.
+
+[Angel Torres] 16:45:21
+And then that has been done. And then if you notice on the lower left hand corner, you see how it says push one commit because it needs to be pushed online
+
+[NOUSHIN HAQUE] 16:45:26
+Yeah. Yeah.
+
+[NOUSHIN HAQUE] 16:45:30
+Okay, I see.
+
+[Angel Torres] 16:45:32
+You usually if you, if you commit all your changes, you'll see a synchronous thing
+
+[NOUSHIN HAQUE] 16:45:35
+Right.
+
+[Angel Torres] 16:45:37
+Oh wait, hold on, the meeting's about to close. I'm going to save the transcript, I'm gonna make a new meeting
+
+[NOUSHIN HAQUE] 16:45:38
+Okay.
+
+[NOUSHIN HAQUE] 16:45:40
+Okay.
+
+[Angel Torres] 16:45:42
+Let me go… let me go transcript, save transcript. Okay, I will make a new meeting. I'll see you then.
+
+[NOUSHIN HAQUE] 16:45:46
+Okay, okay, you
+
