@@ -12,7 +12,7 @@ Data Set for the Building Structure and Energy Use:
 ## Files can be found from the NYC Open DATA Website:
 For the the building structure and energy use dataset [Building Structure and Energy Use](https://data.cityofnewyork.us/Environment/NYC-Building-Energy-and-Water-Data-Disclosure-for-/5zyy-y8am/about_data)
 
-Rename the downloaded file to `building_structure_and_energy_use.csv` and place it in the `data/raw/` directory.
+Rename the downloaded file to `LL84.csv` and place it in the `data/raw/` directory.
 
 ** We shall be renaming the building_structure_and_energy_use.csv to LL84.csv
 
