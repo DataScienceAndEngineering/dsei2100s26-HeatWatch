@@ -34,16 +34,19 @@
 
 ---
 
-Workflow Execution Guide
+**Workflow Execution Guide:**
+
 To ensure a seamless transition from raw data to modeled results, please execute the Jupyter notebooks in the specific order listed below.
 
 
-Prerequisites
+*Prerequisites*
+
 Download Raw Data: Ensure all raw data files are downloaded to the designated directory.
 Rename Files: You must rename your raw data files to match the naming conventions required by the scripts before starting the execution process. Failure to rename files will result in file-not-found errors.
 
 
-Execution Order
+*Execution Order*
+
 Please run the notebooks sequentially as follows to generate the necessary cleaned datasets required for subsequent modeling tasks:
 
 0.7-noushin-ll84-datacleaning.ipynb 
