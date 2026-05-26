@@ -38,6 +38,9 @@ To reduce the size of these datasets, since they are quite large, we applied fil
     - Clear any rows with missing BIN values
     - Violation Status: Open
   Then Download the raw file and rename it to `filtered violations.csv` and place it in the `data/raw/` directory.
+Create another folder data/processed/Big Filter and rename this NOVBINVIO.csv since several notebooks will use this relative import and must exist
 - For the Complaints Dataset, applied the following filters in the NYC Open Data Website before downloading:
     - Complaint Status: Open or Problem Status: Open
+    - Select only the columns:
+   "BIN", "Problem Status", "Complaint Status", "Minor Category", "Major Category"
   Then Download the raw file and rename it to `filtered complaints.csv` and place it in the `data/raw/` directory.
