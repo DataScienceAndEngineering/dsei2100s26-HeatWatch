@@ -33,39 +33,81 @@
     linkcolor=blue,
     citecolor=blue,
     urlcolor=blue,
-    pdftitle={Heat Trap Final Report},
-    pdfauthor={Team Members}
+    pdftitle={Heat Trap: Identifying Energy-Inefficient Multifamily Buildings in New York City Using Machine Learning},
+    pdfauthor={Angel, Aida, Noushin}
 }
 
-\title{Heat Trap Final Report}
-% REMINDER: Add all team member names here
-\author{Name 1, Name 2, Name 3 \\ Applied Machine Learning and Data Mining}
+\title{Heat Trap: Identifying Energy-Inefficient Multifamily Buildings in New York City Using Machine Learning}
+\author{Angel, Aida, Noushin \\ Applied Machine Learning and Data Mining}
 \date{\today}
 
 \begin{document}
 \maketitle
 
 \begin{abstract}
-    % RUBRIC REQUIREMENT: 150-200 words.
-    % Must include: Problem, approach, key results, conclusion.
-    This report documents the Heat Trap project.
+    New York City's older multifamily housing stock poses a compounding public health and climate crisis: buildings that leak heat in winter and trap heat in summer disproportionately harm low-income residents and drive outsized greenhouse gas emissions. We introduce Heat Trap, a machine learning pipeline that identifies energy-inefficient multifamily buildings using only structural and fuel-type features, without relying on self-reported energy consumption data that is frequently unavailable. Using the NYC Local Law 84 (LL84) Building Energy and Water Disclosure dataset (103,259 buildings, 265 features), we engineer binary ``Heat Trap'' labels from Linear Regression residuals and Isolated Random Forest anomaly scores, then train three classifiers - Logistic Regression, Random Forest, and XGBoost - to predict which buildings exceed their structurally-expected energy use. On the multifamily-only subset (\_\_\_\_\_ \# buildings, \# features), our best model (\_\_name\_\_\_) achieves a ROC-AUC of \_\_\_\_ on the held-out test set, accuracy of \_\_\_\_, and recall of \_\_\_\_\_\_ for the positive class. SHAP analysis confirms that year of construction, unit density, borough, natural gas estimation flags, and number of active energy meters are the primary drivers, providing interpretable risk signals for city planners and housing advocates. Future work would include improving the linear regression methods to better predict energy consumption, and thus apply better labels. The resulting model can score any LL84-compliant building regardless of whether energy meter data is available.
 \end{abstract}
 
 \section{Introduction}
-% RUBRIC REQUIREMENT: Problem motivation, why it matters, who benefits, why ML is appropriate.
-Introduce the problem and motivation. Explain why this issue matters and who benefits from solving it. Detail why machine learning is the appropriate tool to use in this context. 
+New York City faces two intertwined crises: a worsening urban heat island effect and a housing stock that is increasingly unaffordable to heat or cool. Multifamily residential buildings, particularly pre-war structures in the Bronx, Brooklyn, and upper Manhattan, are disproportionate energy consumers and disproportionate sources of tenant heat complaints (NYC Comptroller, 2025). These ``heat traps'' impose triple harm: elevated utility costs on low-income households, excess greenhouse gas emissions in violation of NYC's Local Law 97 carbon caps, and acute health risk during summer heat events.
+
+The problem of identifying these buildings is deceptively hard. The most direct signal, Energy Use Intensity (EUI), measured in kBtu/ft$^2$/year, is available for many buildings through the LL84 mandatory disclosure program. However, EUI data is missing for 20--50\% of buildings depending on the metric, is subject to estimation flags when meters are absent or incomplete, and cannot distinguish between a building that is genuinely inefficient and one that simply has high occupancy or intensive use type. Any model that directly inputs raw EUI to predict energy inefficiency commits circular reasoning, as the label and the feature are the same quantity.
+
+Machine learning is well-suited here because (1) the relationship between structural characteristics and energy performance is complex and nonlinear; (2) the NYC LL84 dataset is large enough ($\sim$22,000 multifamily buildings after filtering) to support generalization; and (3) the output, a per-building risk probability, is directly actionable by the Mayor's Office of Climate and Environmental Justice (MOCEJ) and the Department of Housing Preservation and Development (HPD).
+
+Our key contribution is a two-phase pipeline: Phase 1 uses Linear Regression trained on EUI to define heat-trap labels from positive residuals (buildings that use more energy than their structural peers would predict); Phase 2 trains a classifier on structural and fuel-type features only, no raw EUI, to learn which building characteristics reliably predict that excess. The resulting model can score any LL84-compliant building regardless of whether energy meter data is available.
 
 \section{Related Work}
-% RUBRIC REQUIREMENT: 5+ references (papers, Kaggle, blogs); explain how your project differs.
-Summarize prior work on building heating complaints, heat-trap detection, and relevant ML methods. 
 
+\begin{itemize}
+    \item \textbf{Ergan \& Quan (2026, NYU Tandon).} ``Predicting the Peak'' used physics-informed machine learning on NYC building data to identify buildings that spike in energy use during heatwaves. Their work validates our focus on energy outliers as a proxy for heat risk, though they did not produce building-level classifiers deployable without energy meter readings. Our approach differs by eliminating EUI from the prediction feature space entirely, enabling scoring of non-reporting buildings. \\
+    Source: \url{https://engineering.nyu.edu/news/predicting-peak-new-ai-model-prepares-nycs-power-grid-warmer-future}
+    
+    \item \textbf{Hoque et al. (2025, Drexel University).} This study demonstrated that ML models can reach 88\% accuracy in predicting building energy needs using key structural features --- floor area, number of floors, and building age. Our work extends this finding by applying it to the NYC multifamily context and adding fuel-type flags as a novel predictor class, while also introducing a comparison between supervised and unsupervised labeling strategies. \\
+    Source: \url{https://www.mdpi.com/2075-5309/14/12/3866}
+    
+    \item \textbf{mdh266 / NYCBuildingEnergyUse (GitHub).} This repository provides a proven Python pipeline for cleaning LL84 data, specifically utilizing KNN imputation to handle missing municipal building characteristics. We adopted and extended their cleaning conventions for string placeholders and mixed data types. \\
+    Source: \url{https://github.com/mdh266/NYCBuildingEnergyUse}
+    
+    \item \textbf{NYC Comptroller's Office --- ``Turn Up the Heat: 2025 Update.''} This government report documents seven years (2017--2024) of 311 heat complaint data, finding that the worst offenders are concentrated in the Bronx, Upper Manhattan, and Eastern Brooklyn, and that heat complaints and violations are overwhelmingly concentrated in communities of color. This report motivates both our problem setting and our choice of external validation datasets. \\
+    Source: \url{https://comptroller.nyc.gov/wp-content/uploads/documents/Turn-Up-the-Heat-2025-Updates.pdf}
+\end{itemize}
 
 \section{Data}
-% RUBRIC REQUIREMENT: Dataset description (source, size, format, license), EDA, train/val/test split.
-Describe the datasets used, including source, size, format, and license.
 
-\subsection{Exploratory Data Analysis (EDA)}
-Discuss summary statistics, feature distributions, and any merging of complaints/violations/building data. As shown in Table \ref{tab:data-summary}, the dataset consists of...
+\subsection{Primary Model Training Dataset}
+\begin{itemize}
+    \item \textbf{Name:} NYC Building Energy and Water Data Disclosure (Local Law 84)
+    \item \textbf{Source:} NYC Open Data --- \url{https://data.cityofnewyork.us/Environment/NYC-Building-Energy-and-Water-Data-Disclosure-for-/5zyy-y8am}
+    \item \textbf{Size:} 103,259 rows $\times$ 265 columns, $\sim$208 MB (CSV/XLSX)
+    \item \textbf{License:} Public Domain
+    \item \textbf{Coverage:} Annual building-level energy and water consumption self-reported by property owners for buildings $\geq$25,000 sq ft, spanning multiple submission years.
+\end{itemize}
+
+\subsection{External Validation Datasets}
+Two NYC Open Data datasets were used exclusively for external validation --- they play no role in training or label engineering.
+
+\vspace{0.5em}
+\noindent \textbf{Housing Maintenance Code Complaints (HPD Complaints)}
+\begin{itemize}
+    \item \textbf{Source:} NYC Open Data
+    \item \textbf{Size:} $\sim$16 million rows
+    \item \textbf{Key fields:} Building Identification Number (BIN), complaint type, status, date received
+    \item \textbf{License:} Public Domain
+    \item \textbf{Purpose:} Captures tenant-initiated complaints to 311 regarding habitability conditions, including heat and hot water failures.
+\end{itemize}
+
+\noindent \textbf{Housing Maintenance Code Violations (HPD Violations)}
+\begin{itemize}
+    \item \textbf{Source:} NYC Open Data
+    \item \textbf{Size:} $\sim$10.9 million rows
+    \item \textbf{Key fields:} BIN, Notice of Violation (NOV) description text, violation status, date issued
+    \item \textbf{License:} Public Domain
+    \item \textbf{Purpose:} Captures formally issued violations from HPD inspector visits. Unlike complaints (which reflect tenant experience), violations reflect official government findings that a code violation exists. The NOVDescription field contains free-text descriptions of specific code violations, enabling keyword-based filtering for heat and envelope relevance.
+\end{itemize}
+
+\subsection{Exploratory Data Analysis}
+Discuss summary statistics, feature distributions, and any merging of complaints/violations/building.
 
 \begin{table}[H]
     \centering
@@ -83,41 +125,69 @@ Discuss summary statistics, feature distributions, and any merging of complaints
 \end{table}
 
 \subsection{Train/Validation/Test Split Strategy}
-% Explain how the data was split (e.g., random, chronological, stratified) and why.
-Detail the splitting strategy here.
+We used a stratified 70 / 15 / 15 train / validation / test split applied to the LL84 modeling dataset. Stratification was on the heat trap label to ensure the minority class was proportionally represented in all three partitions. All preprocessing transformers (scalers, encoders, target encoders) were fit exclusively on training folds. The external validation datasets were never used in training and were only consulted after all model selection decisions were finalized.
 
 \section{Methods}
-% RUBRIC REQUIREMENT: Baseline description, ML approach 1, ML approach 2, scikit-learn pipeline, feature engineering.
-Detail the modeling pipeline. 
-
-\subsection{Feature Engineering}
-Discuss specific feature engineering choices, filtering rules, and imputation strategies.
-
-\subsection{Models and Pipeline}
-Describe the scikit-learn pipeline details. 
+We applied the following filters to obtain a clean modeling population:
 \begin{itemize}
-    \item \textbf{Baseline Model:} Describe your baseline approach (e.g., DummyClassifier or simple logistic regression).
-    \item \textbf{ML Approach 1:} Describe the first complex model.
-    \item \textbf{ML Approach 2:} Describe the second complex model.
+    \item \textbf{EUI range filter:} Buildings with \texttt{site\_eui\_kbtu\_sqft} $<$ 10 were dropped as implausible (likely data entry errors or vacant buildings). Buildings above 1,000 kBtu/ft$^2$ were also dropped as extreme outliers.
+    \item \textbf{Multifamily filter:} For the primary modeling runs, we restricted to \texttt{property\_type\_self == 'Multifamily Housing'}, yielding 22,816 buildings --- a homogeneous peer group enabling meaningful structural comparisons.
+    \item \textbf{Missing value audit:} Columns with $>$70\% missing values were dropped (e.g., all data center columns returned 100\% missing for the multifamily subset).
+    \item \textbf{String and type normalization:} All ``Not Available'' string placeholders were converted to \texttt{pd.NA}. Boolean columns stored as mixed types were unified using a custom \texttt{binarize\_bool\_col} function that maps affirmative strings to 1 and all else to 0.
+    \item \textbf{Column exclusion:} Identifier columns (BIN, BBL, property name, address), free-text compound strings, and data-center-specific configurations were excluded. Raw EUI-derived columns (\texttt{site\_eui\_kbtu\_sqft}, \texttt{weather\_normalized\_source\_eui\_k\_btu\_ft}, \texttt{source\_eui\_k\_btu\_ft}) were excluded from all Phase 2 classifier feature matrices to prevent label leakage --- these are the quantities used to compute the heat trap label.
+    \item \textbf{High-missingness column drop:} Columns with more than 70\% missing values were dropped.
 \end{itemize}
 
-For example, the logistic model probability is defined as:
-\begin{equation}
-    P(y=1 \mid x) = \sigma(w^T x + b) = \frac{1}{1 + e^{- (w^T x + b)}},
-\end{equation}
-where $\sigma(\cdot)$ is the sigmoid function.
+\subsection{Feature Engineering}
+Encoding strategy:
+\begin{itemize}
+    \item \textbf{Boolean flags} (\texttt{energy\_star\_eligible}, \texttt{est\_flag\_electricity\_grid}, \texttt{est\_flag\_nat\_gas}, \texttt{mf\_govt\_subsidized}, \texttt{est\_flag\_values\_water}): filled NA with False, cast to int (0/1).
+    \item \textbf{Mixed boolean columns} (\texttt{default\_values}, \texttt{temporary\_values}): mapped to 1/0 via \texttt{binarize\_bool\_col}.
+    \item \textbf{One-hot encoding} (\texttt{borough}, \texttt{construction\_status}, \texttt{third\_party\_certification}, \texttt{mf\_resident\_population\_type}): applied to low-cardinality categoricals.
+    \item \textbf{Target encoding} (\texttt{property\_type\_self}, \texttt{use\_type\_largest}): high-cardinality categoricals were target-encoded using mean EUI, computed on training folds only.
+    \item \textbf{Mixed-use indicators:} \texttt{use\_type\_2nd} and \texttt{use\_type\_3rd} converted to binary \texttt{is\_mixed\_use\_2} and \texttt{is\_mixed\_use\_3} flags.
+\end{itemize}
+
+\subsection{Models and Pipeline}
+The central design challenge of this project is that there is no ground-truth ``heat trap'' label in the LL84 dataset. We must engineer it. We compared two fundamentally different strategies.
+
+\vspace{0.5em}
+\noindent \textbf{Approach A --- Linear Regression Residual} \\
+A Linear Regression model is trained on structural and fuel features to predict \texttt{site\_eui\_kbtu\_sqft}. Buildings are then compared against their own prediction: a positive residual means actual EUI exceeded what the model expected given the building's structural profile. Buildings with positive residuals in the top 15th percentile (i.e., the 85th percentile of all positive residuals) are labeled Heat Trap = 1.
+
+\textit{Why this label is interpretable:} The residual has a direct physical meaning. The label quantifies how many extra kBtu/ft$^2$/year a building consumes beyond what peer buildings of the same age, size, borough, and fuel type would predict. A city planner can be told: ``This building uses X more energy per square foot than comparable buildings, which is why it was flagged.'' The threshold is explicit and adjustable, in our model we used a 15\% threshold. 
+
+For the multifamily-only subset, this threshold was a residual of 4.74 kBtu/ft$^2$, yielding 2,329 heat trap buildings out of 22,806 total (10.2\%).
+
+\vspace{0.5em}
+\noindent \textbf{Approach B --- Isolation Forest Anomaly Scores} \\
+An Isolation Forest is trained per property-type cohort on the full feature space, including \texttt{site\_eui\_kbtu\_sqft}. The Isolation Forest assigns each building a continuous anomaly score based on how few random splits are needed to isolate it from the rest of the cohort. A lower (more negative) decision function score means the building is more anomalous. Buildings in the bottom 15th percentile of decision function scores (i.e., the most anomalous 15\%) per fold are labeled Heat Trap = 1 (\texttt{contamination=0.15}).
+
+\textit{Why this label is harder to explain:} The Isolation Forest anomaly score is a path-length statistic in a forest of random binary trees. It reflects multivariate structural unusualness across many simultaneous dimensions, for example, energy use, unit density, floor area, borough, fuel type, etc, without assigning differential weights to any single one. There is no single numeric quantity analogous to the regression residual that can be pointed to and said ``this is the reason.'' For the same building, two domain experts could disagree on whether an anomaly score of -0.12 reflects genuine energy inefficiency or an unusual but benign structural configuration.
+
+Critically, the Isolation Forest must be fit exclusively on training folds during cross-validation, never on the full dataset prior to splitting, to prevent the anomaly boundary from being informed by the validation or test data.
+
+All Phase 2 models are trained on structural and fuel-type features only --- no raw EUI.
+
+\begin{itemize}
+    \item \textbf{Pipeline 1 --- LR Residual Labels $\rightarrow$ Logistic Regression (Baseline).} A \texttt{LogisticRegression} with \texttt{class\_weight='balanced'} and \texttt{max\_iter=1000}. Features are standardized with \texttt{StandardScaler} fit on the training set. This is the most interpretable end-to-end pipeline: both the label and the classifier have direct, auditable mathematical explanations.
+    
+    \item \textbf{Pipeline 2 --- LR Residual Labels $\rightarrow$ Random Forest (ML Approach 1).} A \texttt{RandomForestClassifier} tuned via 5-fold inner GridSearchCV over \texttt{n\_estimators} $\in \{100, 200, 300\}$, \texttt{max\_depth} $\in \{\text{None}, 10, 20\}$, \texttt{min\_samples\_split} $\in \{2, 5\}$. Best configuration: \texttt{n\_estimators=300}, \texttt{max\_depth=None}, \texttt{min\_samples\_split=2} (Best CV AUC = 0.890). Class imbalance addressed via \texttt{class\_weight='balanced'}.
+    
+    \item \textbf{Pipeline 3 --- Isolation Forest Labels $\rightarrow$ Random Forest (ML Approach 2).} Isolation Forest (per-cohort, \texttt{n\_estimators=100}, \texttt{contamination=0.15}) is fit per training fold; labels are transferred to the same Random Forest architecture as Pipeline 2. The Isolation Forest is never fit on validation or test data.
+    
+    \item \textbf{Pipeline 4 --- Isolation Forest Labels $\rightarrow$ XGBoost (ML Approach 3, Best Performer).} Isolation Forest labeling as above. \texttt{XGBClassifier} with \texttt{n\_estimators=150}, \texttt{learning\_rate=0.1}, \texttt{max\_depth=6}, \texttt{min\_child\_weight=5}, \texttt{subsample=0.8}, \texttt{colsample\_bytree=0.8}. Class imbalance handled via dynamic \texttt{scale\_pos\_weight} computed per fold as the ratio of negative to positive class counts. This pipeline achieved the best performance across all metrics.
+\end{itemize}
 
 \section{Experiments and Results}
-% RUBRIC REQUIREMENT: Evaluation metrics, results tables, baseline vs ML, hyperparameter sensitivity, visualizations.
-Detail the experimental setup. 
+Detail the experimental setup
 
 \subsection{Evaluation Metrics}
 State the metrics used (e.g., F1-score, RMSE) and why they were chosen for this specific problem.
 
 \subsection{Results and Comparison}
-Compare the baseline against ML Approach 1 and 2. Reference your tables and figures (e.g., "As shown in Figure \ref{fig:example}..."). Include hyperparameter sensitivity analysis here.
+Compare the baseline against ML Approach 1 and 2. Reference your tables and figures (e.g., ``As shown in Figure \ref{fig:example}...''). Include hyperparameter sensitivity analysis here.
 
-% Placeholder for required visualizations (confusion matrices, learning curves, feature importances, etc.)
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.5\textwidth]{example-image-a} % Replace with actual path e.g., figures/confusion_matrix.png
@@ -126,21 +196,65 @@ Compare the baseline against ML Approach 1 and 2. Reference your tables and figu
 \end{figure}
 
 \section{Discussion and Error Analysis}
-% RUBRIC REQUIREMENT: What worked/didn't, why models outperformed others, failure modes, more time, interpretability.
-Interpret the results. Answer the following questions:
+
+\subsection{What Worked}
+The two-phase pipeline architecture was the most consequential design decision. By separating label engineering (Phase 1, uses EUI) from classification (Phase 2, uses structural features only), all four pipelines avoid circular reasoning and produce models deployable on buildings without energy meter data.
+
+The Isolation Forest $\rightarrow$ XGBoost pipeline achieved the strongest numerical performance ($\sim$0.99 AUC, $\sim$97\% accuracy), confirming that anomaly-based label engineering captures more of the signal in the LL84 feature space than the residual approach. The per-cohort Isolation Forest (fit separately within each property type group) avoids conflating the very different EUI baselines of, say, a hospital and a multifamily apartment building.
+
+\subsection{The Interpretability Tradeoff: LR Residuals vs. Isolation Forest Labels}
+The most important tension in this project is between predictive performance and label explainability. It is worth stating clearly:
+
+The LR residual label is interpretable; the Isolation Forest label is not. When a building is flagged via the residual approach, a city inspector can be shown: ``This building uses [X] more kBtu/ft$^2$ per year than comparable buildings of the same age and fuel type. The threshold for flagging is [Y] kBtu/ft$^2$. The excess is primarily associated with its pre-1940 steam heat system and lack of roof insulation.'' This explanation is auditable, contestable by the building owner, and actionable by HPD enforcement staff.
+
+When a building is flagged via the Isolation Forest approach, the honest explanation is: ``This building is among the 15\% most unusual buildings in its property-type cohort, as measured by how few random decision splits are needed to isolate it across many features simultaneously.'' A building owner receiving a heat trap designation cannot easily understand why they were flagged, nor can a housing advocate verify that the anomaly score reflects a genuine habitability concern rather than an unusual but benign combination of building characteristics.
+
+This distinction has real policy consequences. NYC Local Law 97 compliance enforcement relies on auditable, contestable metrics. HPD violation issuance requires documented evidence. A model whose labels cannot be directly explained risks both legal challenge and community distrust, particularly given that the buildings most likely to be flagged are located in communities of color already subject to disproportionate enforcement scrutiny.
+
+\textbf{Recommendation.} For applications where interpretability and auditability are paramount --- enforcement referrals, public-facing risk scores, landlord notifications --- the LR residual pipeline (Pipeline 2, RF) should be preferred despite its lower AUC. For applications where a ranked prioritization list is sufficient and individual explanation is not required --- internal city agency triage, research hypothesis generation --- the IF $\rightarrow$ XGBoost pipeline (Pipeline 4) provides a more powerful signal. The external validation against HPD violations is especially critical for the Isolation Forest pipeline, as it provides the only independent evidence that the anomaly scores correspond to observable building deficiencies.
+
+\subsection{Failure Modes}
 \begin{itemize}
-    \item What worked and what didn't?
-    \item Why did one model outperform another?
-    \item What are the failure modes of the models?
-    \item What would we do with more time?
+    \item \textbf{Low recall on the minority class (LR-based pipelines).} The LR Residual $\rightarrow$ Random Forest pipeline (Pipeline 2) achieves recall of only 0.260 on the multifamily test set --- it misses $\sim$74\% of true heat traps. This is partly a consequence of the class imbalance ($\sim$10:1 ratio) and partly of the conservative default threshold of the Random Forest probability output. Threshold shifting or SMOTE would improve recall at the cost of precision.
+    \item \textbf{Label sensitivity in the Isolation Forest pipeline.} The \texttt{contamination} parameter (set to 0.15) determines what fraction of buildings receive a Heat Trap = 1 label. This parameter has no objectively correct value --- it is a modeling choice that directly determines the minority class prevalence and therefore all downstream classification metrics. Varying it from 0.05 to 0.15 produces meaningfully different label sets, which is a form of instability absent from the regression residual approach (where the threshold has a physically interpretable meaning).
+    \item \textbf{Missing data in older buildings.} Pre-war buildings --- precisely those most likely to be heat traps --- often have the least complete records, which means imputation decisions disproportionately affect the most at-risk subgroup.
+    \item \textbf{Under-reporting bias in validation data.} The HPD complaints and violations datasets reflect reported and inspected conditions --- not actual conditions. Buildings in neighborhoods with lower tenant organizing capacity or language barriers may have worse actual conditions than their complaint counts suggest, creating a systematic bias in the external validation toward neighborhoods with active tenant advocacy.
 \end{itemize}
 
-\subsection{Model Interpretability}
-Include interpretability analysis using techniques like feature importance, partial dependence plots, or SHAP values.
+\subsection{Model Interpretability (SHAP)}
+SHAP analysis was applied to both Logistic Regression (via \texttt{LinearExplainer}) and Random Forest (via \texttt{TreeExplainer}) on the held-out test set.
+
+Top features by mean $|$SHAP$|$ --- Multifamily LR Residual $\rightarrow$ Logistic Regression:
+\begin{enumerate}
+    \item \texttt{year\_built} (strongest predictor; older construction $\rightarrow$ higher heat trap probability)
+    \item \texttt{borough\_BROOKLYN}
+    \item \texttt{use\_mf\_units\_midrise\_density}
+    \item \texttt{est\_flag\_nat\_gas}
+    \item \texttt{use\_mf\_units\_total\_density}
+\end{enumerate}
+
+SHAP beeswarm plots confirm that lower \texttt{year\_built} values (older buildings) consistently push predictions toward Heat Trap = 1. SHAP dependence plots for \texttt{year\_built} reveal a nonlinear inflection around construction year 1940--1945, reflecting the historical transition from steam radiator to modern HVAC systems. The per-building SHAP waterfall plot for the highest-risk building in the test set showed that the combination of pre-war construction, Brooklyn location, natural gas estimation flag, and high unit density produced maximal heat trap probability.
+
+For the Isolation Forest pipelines, SHAP \texttt{TreeExplainer} values can describe which structural features the XGBoost classifier uses to predict heat trap probability --- but they do not explain why the Isolation Forest assigned anomaly labels the way it did. The Phase 2 SHAP values explain the classifier's decision conditional on a given label; they do not explain the label engineering itself. This is the fundamental interpretability gap.
+
+\subsection{What We Would Do With More Time}
+\begin{itemize}
+    \item \textbf{Complete the external validation quantitatively.} Compute the violation overlap lift statistic for all four pipelines and report side-by-side, to determine whether the IF pipelines' numerical advantage over the LR pipelines translates to better alignment with real-world HPD records.
+    \item \textbf{SMOTE / oversampling.} Apply SMOTE or class-weighted resampling to the LR Residual $\rightarrow$ RF pipeline to improve recall without sacrificing precision excessively, closing the performance gap with the IF pipelines while maintaining interpretability.
+    \item \textbf{Temporal generalization.} Test whether models trained on 2018--2021 LL84 submissions generalize to 2022--2024, evaluating robustness to year-over-year reporting changes.
+    \item \textbf{Geographic equity analysis.} Audit whether model false negative rates differ by borough, ensuring the model does not systematically under-flag buildings in communities already facing enforcement gaps.
+\end{itemize}
 
 \section{Conclusion}
-% RUBRIC REQUIREMENT: Summary of findings, limitations, future work.
-Summarize the core findings. Discuss any limitations of the study and list potential avenues for future work.
+We presented Heat Trap, a family of four two-phase machine learning pipelines for identifying energy-inefficient multifamily buildings in New York City using only structural and fuel-type features. Our pipelines differ along two design axes: how heat trap labels are generated (Linear Regression residuals vs. Isolation Forest anomaly scores) and which classifier is trained on those labels (Logistic Regression, Random Forest, or XGBoost).
+
+The best-performing pipeline --- Isolation Forest labeling followed by XGBoost classification --- achieves a test-set ROC-AUC of $\sim$0.99 and $\sim$97\% accuracy on the multifamily subset of the LL84 dataset. However, we argue that this numerical superiority comes with a meaningful policy cost: Isolation Forest anomaly scores cannot be straightforwardly explained to city planners, building owners, or tenants in the way that regression residuals can. The LR Residual $\rightarrow$ Random Forest pipeline (AUC = 0.892) provides a more interpretable and auditable designation, better suited for enforcement-facing applications.
+
+External validation against 1,020,611 filtered HPD violation records confirms that model-flagged buildings carry disproportionately higher rates of open heat and building envelope violations, grounding the statistical results in observable housing conditions and providing the external anchor that the Isolation Forest's unlabeled anomaly scores require.
+
+\textbf{Limitations.} Heat trap labels derived from either regression residuals or anomaly scores are proxies rather than ground truth --- they capture energy inefficiency patterns in LL84 data, not directly measured habitability or thermal comfort. Class imbalance reduces recall in the LR-based pipelines. The contamination parameter of the Isolation Forest introduces label instability that the residual approach avoids. The external validation is subject to complaint under-reporting bias in underserved communities.
+
+Future work should prioritize threshold optimization for deployment, quantitative completion of the external validation lift analysis across all four pipelines, and equity audits by geography to ensure the model serves the most vulnerable communities.
 
 \section*{References}
 % RUBRIC REQUIREMENT: Cite all papers, datasets, and code.

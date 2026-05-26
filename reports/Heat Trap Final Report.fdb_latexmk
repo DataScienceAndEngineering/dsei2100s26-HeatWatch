@@ -1,5 +1,5 @@
 # Fdb version 4
-["bibtex Heat Trap Final Report"] 0 "Heat Trap Final Report.aux" "Heat Trap Final Report.bbl" "Heat Trap Final Report" 1779652253.34546 0
+["bibtex Heat Trap Final Report"] 0 "Heat Trap Final Report.aux" "Heat Trap Final Report.bbl" "Heat Trap Final Report" 1779796781.2187 0
   "Heat Trap Final Report.aux" 0 -1 0 "pdflatex"
   "c:/texlive/2025/texmf-dist/bibtex/bst/base/apalike.bst" 1764204577 24635 604dafcc79f521a11ea73e506e1fbd98 ""
   "references.bib" 0 -1 0 ""
@@ -7,12 +7,12 @@
   "Heat Trap Final Report.bbl"
   "Heat Trap Final Report.blg"
   (rewritten before read)
-["pdflatex"] 1779652248.56018 "c:/Users/angel/Google Drive Streaming/My Drive/One Drive Replacement/City College/Data Science and Engineering/Applied Machine Learning and Data Mining/Heat Watch Project/Git Cloned Repository/dsei2100s26-HeatWatch/reports/Heat Trap Final Report.tex" "Heat Trap Final Report.pdf" "Heat Trap Final Report" 1779652253.37479 0
-  "Heat Trap Final Report.aux" 1779652252 3086 bd2216092bab26de3263ec49f9fe439c "pdflatex"
+["pdflatex"] 1779796777.88956 "c:/Users/angel/Google Drive Streaming/My Drive/One Drive Replacement/City College/Data Science and Engineering/Applied Machine Learning and Data Mining/Heat Watch Project/Git Cloned Repository/dsei2100s26-HeatWatch/reports/Heat Trap Final Report.tex" "Heat Trap Final Report.pdf" "Heat Trap Final Report" 1779796781.23866 0
+  "Heat Trap Final Report.aux" 1779796780 3918 9c2cfa1328cd0eac10c310482890150b "pdflatex"
   "Heat Trap Final Report.bbl" 0 -1 0 "bibtex Heat Trap Final Report"
-  "Heat Trap Final Report.out" 1779652252 2560 e2d351192795b781ce0a0a9dfe52af37 "pdflatex"
-  "Heat Trap Final Report.tex" 1779652246 6848 526b49019bf0217dc2da2c39d0c9a12c ""
-  "c:/Users/angel/Google Drive Streaming/My Drive/One Drive Replacement/City College/Data Science and Engineering/Applied Machine Learning and Data Mining/Heat Watch Project/Git Cloned Repository/dsei2100s26-HeatWatch/reports/Heat Trap Final Report.tex" 1779652246 6848 526b49019bf0217dc2da2c39d0c9a12c ""
+  "Heat Trap Final Report.out" 1779796780 3896 e8afd58dca229c4a7bda7e8d782dce15 "pdflatex"
+  "Heat Trap Final Report.tex" 1779796777 30269 a3068669d6d1721b497cbede78647144 ""
+  "c:/Users/angel/Google Drive Streaming/My Drive/One Drive Replacement/City College/Data Science and Engineering/Applied Machine Learning and Data Mining/Heat Watch Project/Git Cloned Repository/dsei2100s26-HeatWatch/reports/Heat Trap Final Report.tex" 1779796777 30269 a3068669d6d1721b497cbede78647144 ""
   "c:/texlive/2025/texmf-dist/fonts/enc/dvips/base/8r.enc" 1764207711 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "c:/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc" 1764205961 2900 1537cc8184ad1792082cd229ecc269f4 ""
   "c:/texlive/2025/texmf-dist/fonts/map/fontname/texfonts.map" 1764208663 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -43,18 +43,17 @@
   "c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmsy10.tfm" 1764205864 1124 6c73e740cf17375f03eec0ee63599741 ""
   "c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmsy6.tfm" 1764205864 1116 933a60c408fc0a863a92debe84b2d294 ""
   "c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmsy8.tfm" 1764205864 1120 8b7d695260f3cff42e636090a8002094 ""
+  "c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmti10.tfm" 1764205864 1480 aa8e34af0eb6a2941b776984cf1dfdc4 ""
   "c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb" 1764203490 34811 78b52f49e893bcba91bd7581cdc144c0 ""
   "c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb" 1764203490 32080 340ef9bf63678554ee606688e7b5339d ""
   "c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb" 1764203490 36299 5f9df58c2139e7edcf37c8fca4bd384d ""
-  "c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb" 1764203490 37166 8ab3487cbe3ab49ebce74c29ea2418db ""
-  "c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb" 1764203490 35469 dcf3a5f2fc1862f5952e3ee5eb1d98c4 ""
   "c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb" 1764203490 35752 024fb6c41858982481f6968b5fc26508 ""
   "c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb" 1764203490 32722 d7379af29a190c3f453aba36302ff5a9 ""
   "c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb" 1764203490 32362 bc3f3eec7ab7d65fe700963d4017d32c ""
   "c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb" 1764203490 32734 69e00a6b65cedb993666e42eedb3d48f ""
   "c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb" 1764203490 32726 39f0f9e62e84beb801509898a605dbd5 ""
   "c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb" 1764203490 32569 5e5ddc8df908dea60932f3c484a54c0d ""
-  "c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb" 1764203490 32626 5abc8bb2f28aa647d4c70f8ea38cc0d3 ""
+  "c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb" 1764203490 37944 359e864bd06cde3b1cf57bb20757fb06 ""
   "c:/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb" 1764205961 145929 5c9aebea9ba6e33fc93158c04a3bdcd8 ""
   "c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmss17.pfb" 1764214954 97155 ffb6880a68751002f414154d64548ca3 ""
   "c:/texlive/2025/texmf-dist/fonts/type1/urw/courier/ucrb8a.pfb" 1764206991 50493 4ed1f7e9eba8f1f3e1ec25195460190d ""
