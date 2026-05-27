@@ -34,6 +34,47 @@
 
 ---
 
+**Workflow Execution Guide:**
+
+To ensure a seamless transition from raw data to modeled results, please execute the Jupyter notebooks in the specific order listed below.
+
+
+*Prerequisites*
+
+Download Raw Data: Ensure all raw data files are downloaded to the designated directory.
+Rename Files: You must rename your raw data files to match the naming conventions required by the scripts before starting the execution process. Failure to rename files will result in file-not-found errors.
+
+
+*Execution Order*
+
+Please run the notebooks sequentially as follows to generate the necessary cleaned datasets required for subsequent modeling tasks:
+
+0.7-noushin-ll84-datacleaning.ipynb 
+
+1.1-Aida-LR-LR-All.ipynb 
+
+1.1-Aida-LR-LR-multifamily.ipynb
+
+2.1-Aida-LR-RF-All.ipynb
+
+2.1-noushin-IF-RF-all-buildings.ipynb
+
+2.2-Aida-LR-RF-multifamily.ipynb
+
+2.2-noushin-IF-RF-multifamily.pynb
+
+2.3-noushin-IF-XGB-multifamily.ipynb 
+
+3.1-Aida-LR-XGB-All.ipynb
+
+3.2-Aida-LR-XGB-multifamily.ipynb
+
+Note: The initial script (0.7-noushin-ll84-datacleaning.ipynb) is critical as it generates the master cleaned dataset used by all subsequent modeling scripts. Please ensure this step completes successfully before proceeding to the modeling phase. 
+
+Important: This specific workflow execution guide applies only to the notebooks listed above. If you are working with Angel's notebooks, please refer to the separate workflow execution guide provided for those files. 
+
+---
+
 **Reproducibility:** Clone this repository, and follow the intructions in `data/README.md` to download the large datasets. Install dependencies from `requirements.txt`. Run the notebooks in order (starting with EDA) to reproduce our analysis and results.
 
 Project based on the [cookiecutter data science project template](https://drivendata.github.io/cookiecutter-data-science/). #cookiecutterdatascience

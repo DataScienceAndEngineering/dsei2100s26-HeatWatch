@@ -1,0 +1,237 @@
+================================================================================
+HEATWATCH PROJECT - DOMAIN EXPERT VALIDATION TRANSCRIPTS
+Correspondence with Brian Vant-Hull (bvanthull@ccny.cuny.edu)
+Dates: May 7, 2026 - May 12, 2026
+Project Teammates: Angel Torres, Aida, Noushin
+Chronological Order: Oldest to Newest (First to Last)
+================================================================================
+
+From: Angel Torres <ANGEL.TORRES54@stu-mail.ccny.cuny.edu>
+Sent: Thursday, May 7, 2026 1:30 PM
+To: Brian Vant-hull <bvanthull@ccny.cuny.edu>
+Cc: aida1568@gmail.com <aida1568@gmail.com>; noushinh.96@gmail.com <noushinh.96@gmail.com>
+Subject: Advice on Machine Learning Project
+ 
+Dear Brian Vant-Hull,
+
+My name is Angel, and I am reaching out alongside my project teammates, Aida and Noushin. 
+We are graduate students in the Data Science program at CCNY. Our professor recommended 
+we consult with you for your domain expertise regarding NYC building environments and 
+energy performance.
+
+We are currently developing a machine learning pipeline called "HeatWatch." Our goal is 
+to predict buildings likely to function as indoor "heat traps" due to inefficient energy use 
+and compromised thermal envelopes, utilizing the LL84 annual benchmarking dataset. We are
+testing a two-phase modeling approach: initially using models like Linear Regression and 
+Isolation Forests to flag EUI anomalies, followed by classification models 
+(Logistic Regression, Random Forest) to categorize them.
+
+Our primary challenge right now is establishing a "ground truth" to validate our model's 
+predictions. To do this, we are cross-referencing our flagged buildings with two datasets 
+from NYC Open Data: the Housing Maintenance Code Complaints and the Housing Maintenance 
+Code Violations.
+
+We have successfully reduced the violations dataset down to a couple of million rows by 
+filtering exclusively for "Open" violation statuses. To isolate the relevant data, we are 
+running parallelized keyword searches across the NOVDescription (Notice of Violation Description)
+column. Our initial keyword lists are:
+ - Heat Keywords: ["HEAT", "HOT WATER", "HEATING", "BOILER", "RADIATOR", "PIPE", "NO HEAT"]
+ - Envelope Keywords: ["WINDOW", "CRACKED WINDOW", "BROKEN WINDOW", "ROOF", "EXTERIOR", "INSULATION", "WALL", "FOUNDATION", "ENVELOPE", "AIR LEAK", "WEATHERSTRIP", "CAULK", "SEALANT", "DRAFT", "LEAK"]
+
+The Issue: We are running into significant "noise" and false positives. For example, our
+"WALL" keyword inadvertently flagged the administrative law § 26-1103 ADMIN. CODE: POST 
+AND MAINTAIN A PROPER NOTICE ON WALL OF THE ENTRANCE..., which obviously has nothing to do 
+with a building's thermal envelope.
+
+We would highly value your domain perspective on the following:
+ 1. Filtering Strategy: Are there specific administrative codes, violation classes 
+    (e.g., specific Class B and C violations), or more precise phrasing we should target 
+    to accurately capture thermal envelope failures and heat issues without catching administrative noise?
+ 2. Validation Approach: From your experience, is cross-referencing LL84 energy anomalies 
+    with these specific structural/heat complaints and violations a scientifically sound 
+    method for validating our model?
+ 3. Model Pipeline: Do you believe our current model pipeline makes sense (especially since 
+    we “create” our own heat-trap). Our current pipeline is as follows: identifying buildings 
+    where actual EUI is greater than predicted EUI using Linear Regression and Isolated Random Forest models.
+    Buildings in the top 15% of this anomaly are labeled as heat-traps. We then use a second 
+    logistic or random forest model to classify the buildings as heat-trap or not. Our two-phase 
+    model using the isolated random forest followed by random forest achieved a recall of 0.74 
+    for the heatrap class and 0.99 for the non-heattrap class. 
+
+We know your time is valuable, so any brief insights or guidance you could provide on refining 
+our violation signals would be incredibly helpful to our project.
+
+Thank you very much for your time and expertise.
+
+Best regards,
+Angel, Aida, and Noushin
+M.S. Data Science and Engineering, CCNY
+
+--------------------------------------------------------------------------------
+ 
+From: Brian Vant-hull <bvanthull@ccny.cuny.edu> 
+Sent: Thursday, May 7, 2026 2:58 PM
+To: Angel Torres <ANGEL.TORRES54@stu-mail.ccny.cuny.edu>
+Cc: aida1568@gmail.com; noushinh.96@gmail.com
+Subject: Re: Advice on Machine Learning Project
+ 
+Hi Angel, Aida and Nousin,
+ 
+I have only worked with buildings in which we placed sensors, and have no experience 
+with the LL84 database or violation codes.  It's also unclear to me whether your
+categories are supervised or unsupervised; I have to assume unsupervised since
+I see no example of the categories listed.  Please correct me if I'm wrong
+and fill in the details.
+ 
+I also don't understand the purpose of using one set of models to identify buildings 
+as heat traps, and then a second model to do the same thing.  Are you using the first model
+as ground truth to test the second model?  This seems more of a comparison of models 
+rather than a useful training of a new model.  What was wrong with the first identification?
+ 
+My only advice right now is fairly obvious: your keywords are too broad.  "pipe" is more
+likely to refer to plumbing than heat.  Sometimes it's better to capture a smaller 
+set of higher quality data and avoid noise.  If the term doesn't immediately convey 
+the thought of temperature then you should eliminate it. "roof", "exterior", 
+"foundation" etc should be eliminated.
+
+--------------------------------------------------------------------------------
+
+From: Angel Torres <ANGEL.TORRES54@stu-mail.ccny.cuny.edu>
+Sent: Thursday, May 7, 2026 9:23 PM
+To: Brian Vant-hull <bvanthull@ccny.cuny.edu>
+Cc: aida1568@gmail.com <aida1568@gmail.com>; noushinh.96@gmail.com <noushinh.96@gmail.com>
+Subject: RE: Advice on Machine Learning Project 
+ 
+Hi Brian,
+Thank you so much for getting back to us. We’ve updated the word search for these
+keywords instead:
+
+ Revised Heat Keywords: ["HEAT", "HOT WATER", "HEATING", "BOILER", "RADIATOR", "NO HEAT"]
+ Revised Envelope Keywords: ["WINDOW", "CRACKED WINDOW", "BROKEN WINDOW", "INSULATION", "AIR LEAK", "WEATHERSTRIP", "CAULK", "SEALANT", "DRAFT"]
+
+To answer your questions about the modeling pipeline. Because we do not have an existing
+database of "confirmed heat traps," we are forced to create our own labels.
+
+Here is the breakdown of why we are using two models:
+
+1. Phase 1 is Unsupervised (Creating the Labels)
+Since we don't have ground truth, the first model (Anomaly Detection/Isolation Forest) 
+acts as our labeler. It looks at the LL84 data and finds the statistical anomalies—buildings 
+that are using significantly more energy than their peers of the same age, size, and type. 
+We assign these anomalies a "Yes" for being a potential Heat Trap.
+
+2. Phase 2 is Supervised (The Actual Predictive Model)
+Once we have those "Yes/No" labels from Phase 1, we feed them into a second, 
+supervised model (like a Random Forest). We do this for two reasons:
+ - Interpretability: The second model allows us to extract feature importance (SHAP values) 
+   so we can actually explain why a building is a heat trap based on its structural features, 
+   rather than just saying "it's a statistical anomaly."
+ - Deployment: The Phase 2 model learns the decision boundaries. This allows us to predict 
+   if a new building is a heat trap based purely on its structural features, without needing 
+   to run it through a complex anomaly-scoring algorithm every time.
+
+Where the Violations Dataset fits in:
+We are not using the NYC Open Data violations to train our models. Instead, we are using 
+them as an independent "sanity check." We want to see if the statistical anomalies our 
+Phase 1 model flags actually have a higher rate of real-world temperature complaints 
+compared to the normal buildings.
+
+Thank you again for the check on the keywords. 
+Angel, Aida, and Noushin M.S. Data Science and Engineering, CCNY
+
+--------------------------------------------------------------------------------
+ 
+From: Brian Vant-hull <bvanthull@ccny.cuny.edu> 
+Sent: Thursday, May 7, 2026 10:32 PM
+To: Angel Torres <ANGEL.TORRES54@stu-mail.ccny.cuny.edu>
+Cc: aida1568@gmail.com; noushinh.96@gmail.com
+Subject: Re: Advice on Machine Learning Project
+ 
+Oh, you have structural features - that changes everything.  What do you actually have?
+ 
+Shading of windows is key: I would devise some measure of sky view: the angle of sky that's seen from street
+level between the buildings.  Closely packed high buildings will receive little solar heating.    You'll also find higher floors will be hotter due to more sun exposure.
+ 
+Heat capacity is important.  At the extremes brick/stone buildings will heat slower than wooden
+structures, but wood will cool faster at night. 
+ 
+Finally old buildings will rely on window AC, buildings constructed after 1970 or so are more likely to have
+central air.
+
+--------------------------------------------------------------------------------
+
+From: Angel Torres <ANGEL.TORRES54@stu-mail.ccny.cuny.edu>
+Sent: Tuesday, May 12, 2026 3:34 PM
+To: Brian Vant-hull <bvanthull@ccny.cuny.edu>
+Cc: aida1568@gmail.com <aida1568@gmail.com>; noushinh.96@gmail.com <noushinh.96@gmail.com>
+Subject: RE: Advice on Machine Learning Project 
+ 
+Hi Brian, 
+ 
+While we don't have exact material lists (like brick vs. wood) or street-level sky view
+measurements, we are using several features as proxies for exactly what you
+described:
+
+ For the 1970 AC cutoff and heat capacity: We are heavily utilizing year_built, 
+ alongside use_mf_pct_cooled and use_mf_pct_heated to understand the HVAC infrastructure.
+
+ For shading and floor height: We are using use_mf_units_highrise (which flags if 
+ a building is 10+ stories) and borough to proxy for local density and micro-climates.
+
+To give you a complete picture of what the model is looking at, here is the breakdown of
+the features we are feeding into it:
+
+1. Core Architectural & Scale Features
+ - property_type_self: The primary designation (e.g., Multifamily, Office, Hospital).
+ - year_built: Construction era (proxy for building codes and insulation standards).
+ - use_type_largest_sqft & gfa_self_reported_sqft: Physical footprint and total Gross Floor Area.
+ - num_buildings: Single structure vs. campus.
+ - construction_status: Existing, new, or under renovation.
+
+2. Residential Density & Human Load
+ - use_mf_units_total & use_mf_bedrooms: Total apartment and bedroom counts.
+ - use_mf_bedroom_density: Concentration of inhabitants per square foot.
+ - use_mf_units_highrise: Indicates 10+ stories (requires more energy for elevators/pumps).
+ - use_mf_housing_sqft: Total residential square footage.
+ - mf_govt_subsidized & mf_resident_population_type: Identifies affordable housing and resident types (Student, Senior, General).
+
+3. Geographic & Operational Blueprint
+ - borough: Proxies for micro-climate, infrastructure age, and local density.
+ - pct_electricity: Fuel-source profile (Grid-reliant vs. Fossil-fuel reliant).
+ - use_mf_pct_heated & use_mf_pct_cooled: Percentage of the building climate-controlled for heat or AC.
+ - occupancy_pct: Ratio of occupied space to total space.
+ - use_mf_laundry_hookups_units: Proxy for amenity density and internal plumbing complexity.
+
+4. System Complexity & Mixed-Use Features
+ - is_mixed_use_2 / 3: Secondary/tertiary uses (like ground-floor retail), adding mechanical complexity.
+ - active_it_meters & use_retail_walkin_freezer_units: Signals server rooms or heavy commercial refrigeration needs.
+
+5. Administrative & Data Quality Flags
+ - default_values & est_flag_values_energy: Indicates if the owner used generic estimates rather than precise tracking.
+ - data_quality_checker_run: Signals active auditing of systems.
+ - alert_energy_meter_gaps & alert_energy_meter_overlaps: Flags utility data gaps, often correlating with neglected mechanical infrastructure.
+
+Given these, are there any specific combination that stand out that are the
+most critical predictors for thermal retention. Thanks again for your time and
+input.
+ 
+Sincerely,
+Angel, Aida, and Noushin M.S. Data Science and Engineering, CCNY
+
+--------------------------------------------------------------------------------
+
+From: Brian Vant-hull <bvanthull@ccny.cuny.edu> 
+Sent: Tuesday May 12, 2026 6:38 PM
+To: Angel Torres <ANGEL.TORRES54@stu-mail.ccny.cuny.edu>
+Cc: aida1568@gmail.com; noushinh.96@gmail.com
+Subject: Re: Advice on Machine Learning Project
+
+I would drop the laundry and walk in freezers.  They may heat
+a lot if near them, but on a building scale I don't see it being noticeable.
+ 
+You've got a lot of rough data here, hopefully the ML will sort it
+out.  Don't expect great results, but anything is better than nothing.
+ 
+If you have vegetation that can be useful, the ML may figure out
+it's more important for buildings nor more than 3 stories high.
+================================================================================
