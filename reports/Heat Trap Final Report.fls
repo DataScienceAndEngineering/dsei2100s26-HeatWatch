@@ -19,18 +19,6 @@ INPUT c:/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty
 INPUT c:/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty
 INPUT c:/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty
 INPUT c:/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty
-INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
-INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
-INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
-INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
-INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty
-INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty
-INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
-INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
-INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
-INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics-def/pdftex.def
-INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics-def/pdftex.def
-INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics-def/pdftex.def
 INPUT c:/texlive/2025/texmf-dist/tex/latex/float/float.sty
 INPUT c:/texlive/2025/texmf-dist/tex/latex/float/float.sty
 INPUT c:/texlive/2025/texmf-dist/tex/latex/caption/caption.sty
@@ -39,6 +27,16 @@ INPUT c:/texlive/2025/texmf-dist/tex/latex/caption/caption3.sty
 INPUT c:/texlive/2025/texmf-dist/tex/latex/caption/caption3.sty
 INPUT c:/texlive/2025/texmf-dist/tex/latex/caption/subcaption.sty
 INPUT c:/texlive/2025/texmf-dist/tex/latex/caption/subcaption.sty
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.sty
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.sty
+INPUT c:/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+INPUT c:/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype-pdftex.def
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype-pdftex.def
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype-pdftex.def
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.cfg
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.cfg
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/microtype.cfg
 INPUT c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsmath.sty
 INPUT c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsmath.sty
 INPUT c:/texlive/2025/texmf-dist/tex/latex/amsmath/amsopn.sty
@@ -81,8 +79,6 @@ INPUT c:/texlive/2025/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
 INPUT c:/texlive/2025/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
 INPUT c:/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty
 INPUT c:/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty
-INPUT c:/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty
-INPUT c:/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty
 INPUT c:/texlive/2025/texmf-dist/tex/generic/stringenc/stringenc.sty
 INPUT c:/texlive/2025/texmf-dist/tex/generic/stringenc/stringenc.sty
 INPUT c:/texlive/2025/texmf-dist/tex/latex/hyperref/pd1enc.def
@@ -111,6 +107,9 @@ INPUT c:/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty
 INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg
 INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg
 INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg
+INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics-def/pdftex.def
+INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics-def/pdftex.def
+INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics-def/pdftex.def
 INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx
 INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx
 INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx
@@ -133,14 +132,9 @@ INPUT ./Heat Trap Final Report.aux
 INPUT ./Heat Trap Final Report.aux
 INPUT Heat Trap Final Report.aux
 OUTPUT Heat Trap Final Report.aux
-INPUT c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
-INPUT c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
-INPUT c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
-INPUT c:/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
-INPUT c:/texlive/2025/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
-INPUT c:/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
-INPUT c:/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
-INPUT c:/texlive/2025/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-cmr.cfg
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-cmr.cfg
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-cmr.cfg
 INPUT c:/texlive/2025/texmf-dist/tex/latex/graphics/color.sty
 INPUT ./Heat Trap Final Report.out
 INPUT ./Heat Trap Final Report.out
@@ -150,6 +144,9 @@ OUTPUT Heat Trap Final Report.pdf
 INPUT ./Heat Trap Final Report.out
 INPUT ./Heat Trap Final Report.out
 OUTPUT Heat Trap Final Report.out
+INPUT c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+INPUT c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+INPUT c:/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmr17.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmr12.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmr8.tfm
@@ -167,51 +164,44 @@ INPUT c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 INPUT c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 INPUT c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msa.cfg
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msa.cfg
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msa.cfg
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam7.tfm
 INPUT c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 INPUT c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 INPUT c:/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msb.cfg
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msb.cfg
+INPUT c:/texlive/2025/texmf-dist/tex/latex/microtype/mt-msb.cfg
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm7.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmr12.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm
+INPUT c:/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmmi10.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmsy10.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmex10.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
-INPUT c:/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/jknappen/ec/tcrm1095.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm
 INPUT c:/texlive/2025/texmf-dist/tex/latex/psnfss/ot1pcr.fd
 INPUT c:/texlive/2025/texmf-dist/tex/latex/psnfss/ot1pcr.fd
 INPUT c:/texlive/2025/texmf-dist/tex/latex/psnfss/ot1pcr.fd
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/adobe/courier/pcrr7t.tfm
-INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc
 INPUT c:/texlive/2025/texmf-dist/fonts/vf/adobe/courier/pcrr7t.vf
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/adobe/courier/pcrr8r.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/enc/dvips/base/8r.enc
+INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm
 INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmti10.tfm
-INPUT c:/texlive/2025/texmf-dist/tex/latex/mwe/example-image-a.tex
-INPUT c:/texlive/2025/texmf-dist/tex/latex/mwe/example-image-a.tex
-INPUT c:/texlive/2025/texmf-dist/tex/latex/mwe/example-image-a.pdf
-INPUT c:/texlive/2025/texmf-dist/tex/latex/mwe/example-image-a.pdf
-INPUT c:/texlive/2025/texmf-dist/tex/latex/mwe/example-image-a.pdf
-INPUT c:/texlive/2025/texmf-dist/tex/latex/mwe/example-image-a.pdf
-INPUT c:/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
-INPUT c:/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
-INPUT c:/texlive/2025/texmf-dist/tex/latex/listings/lstlang1.sty
-INPUT c:/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmr9.tfm
-INPUT c:/texlive/2025/texmf-dist/fonts/tfm/adobe/courier/pcrr7t.tfm
-INPUT c:/texlive/2025/texmf-dist/fonts/tfm/adobe/courier/pcrb7t.tfm
-INPUT c:/texlive/2025/texmf-dist/fonts/vf/adobe/courier/pcrb7t.vf
-INPUT c:/texlive/2025/texmf-dist/fonts/tfm/adobe/courier/pcrb8r.tfm
-INPUT c:/texlive/2025/texmf-dist/fonts/vf/adobe/courier/pcrr7t.vf
-INPUT c:/texlive/2025/texmf-dist/fonts/tfm/adobe/courier/pcrr8r.tfm
+INPUT c:/texlive/2025/texmf-dist/fonts/tfm/adobe/courier/pcrro7t.tfm
+INPUT c:/texlive/2025/texmf-dist/fonts/vf/adobe/courier/pcrro7t.vf
+INPUT c:/texlive/2025/texmf-dist/fonts/tfm/adobe/courier/pcrro8r.tfm
 INPUT Heat Trap Final Report.aux
 INPUT ./Heat Trap Final Report.out
 INPUT ./Heat Trap Final Report.out
@@ -221,11 +211,9 @@ INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb
 INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb
 INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb
 INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr17.pfb
-INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb
 INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb
 INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb
 INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb
-INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/lm/lmss17.pfb
 INPUT c:/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb
-INPUT c:/texlive/2025/texmf-dist/fonts/type1/urw/courier/ucrb8a.pfb
 INPUT c:/texlive/2025/texmf-dist/fonts/type1/urw/courier/ucrr8a.pfb
+INPUT c:/texlive/2025/texmf-dist/fonts/type1/urw/courier/ucrro8a.pfb
