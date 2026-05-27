@@ -4,6 +4,7 @@
 \documentclass[11pt]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage{graphicx}
+\graphicspath{{./}{figures/}{report/figures/}{reports/figures/}}
 \usepackage{float}
 \usepackage{caption}
 \usepackage{subcaption}
@@ -120,7 +121,11 @@ Compare the baseline against ML Approach 1 and 2. Reference your tables and figu
 % Placeholder for required visualizations (confusion matrices, learning curves, feature importances, etc.)
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.5\textwidth]{example-image-a} % Replace with actual path e.g., figures/confusion_matrix.png
+    \IfFileExists{noushin_shap_bar_IF-RF-multifamily.png}{
+        \includegraphics[width=0.9\textwidth]{noushin_shap_bar_IF-RF-multifamily.png}
+    }{
+        \fbox{\parbox{0.9\textwidth}{\centering Missing figure file. Add it to figures/, report/figures/, or reports/figures/.}}
+    }
     \caption{Example figure: replace with confusion matrices, learning curves, or residual plots.}
     \label{fig:example}
 \end{figure}
