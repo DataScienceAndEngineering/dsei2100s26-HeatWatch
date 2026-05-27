@@ -14,7 +14,7 @@ For the the building structure and energy use dataset [Building Structure and En
 
 Rename the downloaded file to `LL84.csv` and place it in the `data/raw/` directory.
 
-** We shall be renaming the building_structure_and_energy_use.csv to LL84.csv
+** We shall be renaming the building_structure_and_energy_use.csv to LL84.csv but users should have a copy named this to run all notebooks properly.
 
 
 
